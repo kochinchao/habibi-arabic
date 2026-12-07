@@ -1,0 +1,2418 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>埃及旅遊必備｜阿拉伯數字＆常用會話有聲教室</title>
+  <!-- 載入 Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 載入 Google Fonts: Noto Sans TC (繁中) & Cairo (清晰阿拉伯文字體) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              papyrus: '#FDF8EC',
+              sand: '#F5E8C7',
+              gold: {
+                400: '#E5B94B',
+                500: '#D4A024',
+                600: '#B58315',
+              },
+              nile: {
+                700: '#1E4068',
+                800: '#153050',
+                900: '#0E223A',
+              },
+              terracotta: '#C05621',
+            },
+            fontFamily: {
+              sans: ['"Noto Sans TC"', 'sans-serif'],
+              arabic: ['"Cairo"', 'sans-serif'],
+            },
+          },
+        },
+      };
+    }
+  </script>
+
+  <style>
+    /* 基礎字體與背景 */
+    body {
+      background-color: #FDF8EC;
+      background-image: radial-gradient(#E8D5A7 0.75px, transparent 0.75px);
+      background-size: 20px 20px;
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* 埃及主題色輔助樣式（確保各種瀏覽器與環境皆一致呈現） */
+    .bg-papyrus { background-color: #FDF8EC; }
+    .bg-sand { background-color: #F5E8C7; }
+    .bg-sand-soft { background-color: rgba(245, 232, 199, 0.65); }
+    .border-sand { border-color: #F5E8C7; }
+    .bg-gold-400 { background-color: #E5B94B; }
+    .bg-gold-500 { background-color: #D4A024; }
+    .bg-gold-600 { background-color: #B58315; }
+    .text-gold-400 { color: #E5B94B; }
+    .text-gold-500 { color: #D4A024; }
+    .text-gold-600 { color: #B58315; }
+    .border-gold-400 { border-color: #E5B94B; }
+    .border-gold-500 { border-color: #D4A024; }
+    .bg-nile-700 { background-color: #1E4068; }
+    .bg-nile-800 { background-color: #153050; }
+    .bg-nile-900 { background-color: #0E223A; }
+    .text-nile-700 { color: #1E4068; }
+    .text-nile-800 { color: #153050; }
+    .text-nile-900 { color: #0E223A; }
+    .border-nile-700 { border-color: #1E4068; }
+    .border-nile-800 { border-color: #153050; }
+    .bg-terracotta { background-color: #C05621; }
+    .text-terracotta { color: #C05621; }
+
+    .grad-nile-header { background: linear-gradient(90deg, #0E223A, #153050, #0E223A); }
+    .grad-nile-card { background: linear-gradient(135deg, #0E223A, #153050); }
+    .grad-gold-btn { background: linear-gradient(90deg, #D4A024, #B58315); }
+    .grad-gold-btn:hover { background: linear-gradient(90deg, #E5B94B, #D4A024); }
+    .grad-gold-badge { background: linear-gradient(135deg, #E5B94B, #B58315); }
+
+    .hover-gold-400:hover { background-color: #E5B94B; }
+    .hover-gold-600:hover { background-color: #B58315; }
+    .hover-nile-700:hover { background-color: #1E4068; }
+    .hover-nile-900:hover { background-color: #0E223A; }
+    .hover-sand:hover { background-color: #F5E8C7; }
+    .hover-border-gold:hover { border-color: #E5B94B; }
+
+    /* 阿拉伯數字專用樣式（由左往右讀） */
+    .arabic-num {
+      font-family: 'Cairo', 'Tahoma', sans-serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    /* 阿拉伯語句子專用樣式（由右往左讀，標點符號位置正確） */
+    .arabic-text {
+      font-family: 'Cairo', 'Tahoma', sans-serif;
+      direction: rtl;
+      unicode-bidi: isolate;
+    }
+
+    /* 3D 翻牌效果 */
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .transform-style-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.5s cubic-bezier(0.4, 0.2, 0.2, 1);
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+
+    /* 遊戲卡片發光與震動動畫 */
+    @keyframes matchPulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.06); box-shadow: 0 0 18px rgba(212, 160, 36, 0.75); }
+      100% { transform: scale(1); }
+    }
+    .animate-match {
+      animation: matchPulse 0.45s ease-out;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px); }
+      40% { transform: translateX(6px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+    .animate-shake {
+      animation: shake 0.35s ease-in-out;
+    }
+
+    /* 自動朗讀高亮外框 */
+    .autoplay-highlight {
+      box-shadow: 0 0 0 4px #E5B94B;
+      border-radius: 1rem;
+    }
+
+    /* 自訂捲軸隱藏（用於橫向分頁列） */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* 喇叭發音波動動畫 */
+    @keyframes soundWave {
+      0% { transform: scale(1); opacity: 1; }
+      100% { transform: scale(1.45); opacity: 0; }
+    }
+    .speaking-ring::after {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      border: 2px solid #D4A024;
+      animation: soundWave 0.75s ease-out infinite;
+    }
+  </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col">
+
+  <!-- 頂部導覽與語音設定列 -->
+  <header class="grad-nile-header text-white shadow-lg sticky top-0 z-40 border-b-4 border-gold-500">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- 標題區 -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl grad-gold-badge flex items-center justify-center shadow-md text-nile-900 font-black text-xl">
+          🏛️
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-black tracking-wide text-gold-400 leading-tight">
+            埃及旅遊阿拉伯語冒險教室
+          </h1>
+          <p class="text-xs text-slate-300">
+            ٠～١٠٠٠ 數字字卡・旅遊常用會話・翻牌遊戲・實戰測驗
+          </p>
+        </div>
+      </div>
+
+      <!-- 語音控制工具列 -->
+      <div class="flex items-center gap-2 bg-nile-700 px-3 py-1.5 rounded-xl border border-gold-500/40">
+        <button id="btnToggleSpeed" onclick="toggleSpeechRate()"
+          class="text-xs font-bold px-2.5 py-1 rounded-lg bg-nile-900 hover-gold-600 text-gold-400 hover:text-white transition flex items-center gap-1"
+          title="切換語音朗讀速度">
+          <span>🐢 語速:</span>
+          <span id="speedLabel">正常 1.0x</span>
+        </button>
+        <button id="btnToggleSfx" onclick="toggleSfx()"
+          class="text-xs font-bold px-2.5 py-1 rounded-lg bg-nile-900 hover-nile-700 text-white transition"
+          title="開啟或關閉遊戲音效">
+          🔔 音效: 開
+        </button>
+      </div>
+    </div>
+
+    <!-- 主分頁導覽列 -->
+    <nav class="max-w-5xl mx-auto px-2 sm:px-4">
+      <div class="flex overflow-x-auto no-scrollbar gap-1 sm:gap-2 pb-2 pt-1">
+        <button onclick="switchTab('flashcards')" id="tab-flashcards"
+          class="tab-btn flex-shrink-0 px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-1.5 bg-gold-500 text-nile-900 shadow">
+          <span>🃏</span> 數字字卡
+        </button>
+        <button onclick="switchTab('phrases')" id="tab-phrases"
+          class="tab-btn flex-shrink-0 px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-1.5 text-slate-200 hover-nile-700">
+          <span>💬</span> 旅遊常用會話
+          <span class="px-1.5 py-0.5 text-[10px] rounded-full bg-terracotta text-white font-extrabold">NEW</span>
+        </button>
+        <button onclick="switchTab('game')" id="tab-game"
+          class="tab-btn flex-shrink-0 px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-1.5 text-slate-200 hover-nile-700">
+          <span>🎮</span> 有聲翻牌遊戲
+        </button>
+        <button onclick="switchTab('converter')" id="tab-converter"
+          class="tab-btn flex-shrink-0 px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-1.5 text-slate-200 hover-nile-700">
+          <span>🔢</span> 數字轉換＆反查
+        </button>
+        <button onclick="switchTab('travel')" id="tab-travel"
+          class="tab-btn flex-shrink-0 px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-1.5 text-slate-200 hover-nile-700">
+          <span>🐪</span> 旅遊實戰測驗
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 語音引擎狀態提示條 -->
+  <div id="voiceBanner" class="hidden bg-amber-100 border-b border-amber-300 text-amber-900 text-xs px-4 py-2 text-center">
+    ⚠️ 偵測到您的裝置目前尚未安裝「阿拉伯語」語音包，系統將嘗試使用預設語音朗讀。建議在手機或電腦的系統設定中新增 <strong>Arabic (Egypt / Saudi Arabia)</strong> 語音以獲得最佳發音效果！
+  </div>
+
+  <!-- 主要內容區 -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6">
+
+    <!-- ==================== 分頁 1：完整數字教學與有聲字卡 ==================== -->
+    <section id="section-flashcards" class="space-y-6">
+      <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-md border-2 border-sand flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-2.5 py-0.5 rounded-full bg-terracotta text-white text-xs font-bold">埃及旅遊必知</span>
+            <h2 class="text-base sm:text-lg font-extrabold text-nile-900">阿拉伯文從右往左寫，但「數字從左往右讀」！</h2>
+          </div>
+          <p class="text-sm text-slate-600">
+            點擊卡片上的 <strong class="text-gold-600">🔊 喇叭按鈕</strong> 聽道地發音，點擊卡片本身可 <strong class="text-nile-700">翻面看記憶口訣與中文諧音</strong>。
+          </p>
+        </div>
+        <button id="btnAutoPlay" onclick="toggleAutoPlayCategory()"
+          class="flex-shrink-0 w-full md:w-auto px-4 py-2.5 rounded-xl bg-nile-800 hover-nile-900 text-gold-400 font-bold text-sm shadow transition flex items-center justify-center gap-2">
+          <span id="autoPlayIcon">▶️</span>
+          <span id="autoPlayText">依序朗讀本區</span>
+        </button>
+      </div>
+
+      <!-- 數字分類篩選按鈕 -->
+      <div class="flex flex-wrap gap-2">
+        <button onclick="selectCategory('basic')" id="cat-basic"
+          class="cat-btn px-4 py-2 rounded-xl text-sm font-bold transition shadow-sm bg-nile-800 text-gold-400 border-2 border-nile-800">
+          0～9 基礎數字 (٠-٩)
+        </button>
+        <button onclick="selectCategory('teens')" id="cat-teens"
+          class="cat-btn px-4 py-2 rounded-xl text-sm font-bold transition shadow-sm bg-white text-nile-800 border-2 border-sand hover-border-gold">
+          10～19 十幾位 (١٠-١٩)
+        </button>
+        <button onclick="selectCategory('tens')" id="cat-tens"
+          class="cat-btn px-4 py-2 rounded-xl text-sm font-bold transition shadow-sm bg-white text-nile-800 border-2 border-sand hover-border-gold">
+          20～90 整十殺價常用
+        </button>
+        <button onclick="selectCategory('hundreds')" id="cat-hundreds"
+          class="cat-btn px-4 py-2 rounded-xl text-sm font-bold transition shadow-sm bg-white text-nile-800 border-2 border-sand hover-border-gold">
+          100～1000 百位與千位
+        </button>
+      </div>
+
+      <!-- 本分類教學重點提示 -->
+      <div id="categoryTip" class="bg-gradient-to-r from-amber-50 to-orange-50 border-l-4 border-gold-500 rounded-r-xl p-3.5 text-sm text-slate-700 shadow-sm">
+      </div>
+
+      <!-- 互動字卡網格 -->
+      <div id="flashcardGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4">
+      </div>
+    </section>
+
+    <!-- ==================== 分頁 2：埃及旅遊常用會話（全新強化！） ==================== -->
+    <section id="section-phrases" class="hidden space-y-5">
+      <!-- 頂部導覽與功能列 -->
+      <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-md border-2 border-sand space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="px-2.5 py-0.5 rounded-full bg-terracotta text-white text-xs font-bold">行前速成</span>
+              <h2 class="text-lg sm:text-xl font-black text-nile-900">埃及旅遊 39 句道地有聲會話</h2>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600">
+              收錄埃及當地口語（Masri）問候、購物殺價與交通應急！點 <strong class="text-gold-600">🔊</strong> 聽發音、點 <strong class="text-nile-700">📱 大字出示</strong> 直接給當地人看，點 <strong class="text-amber-600">⭐</strong> 收藏必背句。
+            </p>
+          </div>
+          <button id="btnAutoPlayPhrases" onclick="toggleAutoPlayPhrases()"
+            class="flex-shrink-0 w-full md:w-auto px-4 py-2.5 rounded-xl bg-nile-800 hover-nile-900 text-gold-400 font-bold text-sm shadow transition flex items-center justify-center gap-2">
+            <span id="phraseAutoIcon">▶️</span>
+            <span id="phraseAutoText">依序朗讀本分類</span>
+          </button>
+        </div>
+
+        <!-- 搜尋與分類列 -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <div class="relative flex-1">
+            <input type="text" id="phraseSearch" oninput="renderPhraseCards()"
+              placeholder="🔍 搜尋中文、拼音或諧音（例如：早安、便宜、水、廁所）"
+              class="w-full px-4 py-2.5 rounded-xl border-2 border-sand focus:border-gold-500 focus:outline-none text-sm bg-papyrus text-nile-900 font-medium" />
+          </div>
+        </div>
+
+        <!-- 會話分類按鈕 -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="selectPhraseCategory('greetings')" id="pcat-greetings"
+            class="pcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm bg-nile-800 text-gold-400 border-2 border-nile-800">
+            👋 問候與禮貌 (15)
+          </button>
+          <button onclick="selectPhraseCategory('shopping')" id="pcat-shopping"
+            class="pcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm bg-white text-nile-800 border-2 border-sand hover-border-gold">
+            🛍️ 購物殺價必備 (12)
+          </button>
+          <button onclick="selectPhraseCategory('survival')" id="pcat-survival"
+            class="pcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm bg-white text-nile-800 border-2 border-sand hover-border-gold">
+            🚕 交通・餐廳・應急 (12)
+          </button>
+          <button onclick="selectPhraseCategory('all')" id="pcat-all"
+            class="pcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm bg-white text-nile-800 border-2 border-sand hover-border-gold">
+            📚 全部顯示 (39)
+          </button>
+          <button onclick="selectPhraseCategory('favorites')" id="pcat-favorites"
+            class="pcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm bg-white text-nile-800 border-2 border-sand hover-border-gold">
+            ⭐ 我的必背收藏 (<span id="favCount">0</span>)
+          </button>
+        </div>
+      </div>
+
+      <!-- 本分類文化與學習提示 -->
+      <div id="phraseCategoryTip" class="bg-gradient-to-r from-amber-50 to-orange-50 border-l-4 border-gold-500 rounded-r-xl p-3.5 text-sm text-slate-700 shadow-sm">
+      </div>
+
+      <!-- 購物殺價專屬：現場殺價金額組合器（選到購物或全部時顯示） -->
+      <div id="bargainBuilderBox" class="hidden grad-nile-card text-white rounded-2xl p-4 sm:p-5 shadow-md border-2 border-gold-500/60 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <div class="text-xs font-bold text-gold-400 tracking-wider">🛍️ 殺價實戰組合器（數字＋句子馬上用）</div>
+            <div class="text-sm text-slate-200 mt-0.5">輸入或點選你想還價的金額，直接唸給老闆聽或大字給他看！</div>
+          </div>
+          <div class="flex items-center gap-2">
+            <input type="number" id="bargainPriceInput" min="1" max="5000" value="100" oninput="updateBargainBuilder()"
+              class="w-24 px-3 py-1.5 rounded-xl bg-white text-nile-900 font-black text-lg text-center focus:outline-none border-2 border-gold-400" />
+            <span class="text-xs font-bold text-gold-400">EGP 埃鎊</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-1.5">
+          <button onclick="setBargainPrice(20)" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-gold-500 hover:text-nile-900 text-xs font-bold transition">20</button>
+          <button onclick="setBargainPrice(50)" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-gold-500 hover:text-nile-900 text-xs font-bold transition">50</button>
+          <button onclick="setBargainPrice(75)" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-gold-500 hover:text-nile-900 text-xs font-bold transition">75</button>
+          <button onclick="setBargainPrice(100)" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-gold-500 hover:text-nile-900 text-xs font-bold transition">100</button>
+          <button onclick="setBargainPrice(150)" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-gold-500 hover:text-nile-900 text-xs font-bold transition">150</button>
+          <button onclick="setBargainPrice(200)" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-gold-500 hover:text-nile-900 text-xs font-bold transition">200</button>
+          <button onclick="setBargainPrice(300)" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-gold-500 hover:text-nile-900 text-xs font-bold transition">300</button>
+          <button onclick="setBargainPrice(500)" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-gold-500 hover:text-nile-900 text-xs font-bold transition">500</button>
+        </div>
+
+        <div class="bg-white/10 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-white/15">
+          <div class="space-y-1">
+            <div id="bargainZhText" class="text-sm font-bold text-amber-200">「可以算 100 埃鎊嗎？」</div>
+            <div id="bargainArText" class="arabic-text text-2xl sm:text-3xl font-extrabold text-white">ممكن ١٠٠ جنيه؟</div>
+            <div id="bargainPronText" class="text-xs sm:text-sm text-gold-400 font-bold">Momken Meya geneh? ・ 夢肯 美亞 吉內？</div>
+          </div>
+          <div class="flex sm:flex-col gap-2 flex-shrink-0">
+            <button onclick="speakBargainSentence(this)"
+              class="relative flex-1 sm:flex-none px-4 py-2 rounded-xl bg-gold-500 hover-gold-400 text-nile-900 font-extrabold text-xs sm:text-sm shadow transition flex items-center justify-center gap-1.5">
+              <span>🔊</span> 朗讀殺價
+            </button>
+            <button onclick="openBargainBigCard()"
+              class="flex-1 sm:flex-none px-4 py-2 rounded-xl bg-white/20 hover:bg-white/30 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-1.5">
+              <span>📱</span> 大字給老闆看
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 會話卡片清單 -->
+      <div id="phrasesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+      </div>
+    </section>
+
+    <!-- ==================== 分頁 3：有聲翻牌記憶遊戲 ==================== -->
+    <section id="section-game" class="hidden space-y-5">
+      <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-md border-2 border-sand space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-nile-900 flex items-center gap-2">
+              <span>🎮</span> 有聲翻牌配對冒險
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              翻開卡片會自動唸出阿拉伯語發音！支援「阿拉伯數字配對」與「旅遊常用句配對」關卡。
+            </p>
+          </div>
+          <button onclick="startMemoryGame()"
+            class="px-5 py-2.5 rounded-xl grad-gold-btn text-white font-bold text-sm shadow-md transition active:scale-95">
+            🔄 重新發牌
+          </button>
+        </div>
+
+        <!-- 關卡難度選擇 -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="setGameLevel('basic')" id="lvl-basic"
+            class="lvl-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-nile-800 text-gold-400 transition">
+            🌟 初級：0～9 基礎 (6組)
+          </button>
+          <button onclick="setGameLevel('teens')" id="lvl-teens"
+            class="lvl-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-sand-soft text-nile-900 hover-sand transition">
+            ⭐ 中級：10～90 十位數 (6組)
+          </button>
+          <button onclick="setGameLevel('hundreds')" id="lvl-hundreds"
+            class="lvl-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-sand-soft text-nile-900 hover-sand transition">
+            🔥 高級：100～1000 大額價錢 (6組)
+          </button>
+          <button onclick="setGameLevel('mix')" id="lvl-mix"
+            class="lvl-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-sand-soft text-nile-900 hover-sand transition">
+            👑 市集數字混合 (8組)
+          </button>
+          <button onclick="setGameLevel('phrases')" id="lvl-phrases"
+            class="lvl-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-sand-soft text-nile-900 hover-sand transition">
+            💬 旅遊常用句配對 (6組)
+          </button>
+        </div>
+
+        <!-- 遊戲狀態列 -->
+        <div class="grid grid-cols-3 gap-3 pt-1">
+          <div class="bg-papyrus rounded-xl p-2.5 text-center border border-sand">
+            <div class="text-xs text-slate-500 font-medium">已配對</div>
+            <div class="text-lg font-black text-nile-900"><span id="gameMatches">0</span> / <span id="gameTotalPairs">6</span></div>
+          </div>
+          <div class="bg-papyrus rounded-xl p-2.5 text-center border border-sand">
+            <div class="text-xs text-slate-500 font-medium">翻牌次數</div>
+            <div class="text-lg font-black text-terracotta" id="gameMoves">0</div>
+          </div>
+          <div class="bg-papyrus rounded-xl p-2.5 text-center border border-sand">
+            <div class="text-xs text-slate-500 font-medium">計時</div>
+            <div class="text-lg font-black text-gold-600" id="gameTimer">00:00</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 翻牌遊戲盤面 -->
+      <div id="memoryBoard" class="grid grid-cols-3 sm:grid-cols-4 gap-3 sm:gap-4 max-w-3xl mx-auto">
+      </div>
+    </section>
+
+    <!-- ==================== 分頁 4：任意數字轉換器與阿拉伯鍵盤反查 ==================== -->
+    <section id="section-converter" class="hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- 左側：輸入數字 -> 轉換為埃及阿拉伯數字與發音 -->
+        <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-sand space-y-4">
+          <h2 class="text-lg font-black text-nile-900 flex items-center gap-2">
+            <span>🔄</span> 任意數字轉換＆發音 (0～9999)
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600">
+            輸入任何價錢、房號或年份，立刻查看埃及寫法、埃及口語念法並聆聽發音！
+          </p>
+
+          <div class="flex gap-2">
+            <input type="number" id="convInput" min="0" max="9999" value="250" oninput="updateConverter()"
+              placeholder="輸入數字，例如 250"
+              class="flex-1 px-4 py-3 rounded-xl border-2 border-sand focus:border-gold-500 focus:outline-none text-xl font-black text-nile-900 bg-papyrus" />
+            <button onclick="speakConvertedNumber()"
+              class="px-5 py-3 rounded-xl grad-gold-btn text-white font-bold shadow-md transition active:scale-95 flex items-center gap-1.5">
+              <span>🔊</span> 朗讀
+            </button>
+          </div>
+
+          <!-- 常用旅遊價錢快捷鍵 -->
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-xs text-slate-500 self-center mr-1">常見價錢:</span>
+            <button onclick="setConvValue(15)" class="px-2.5 py-1 rounded-lg bg-sand-soft hover-gold-400 text-xs font-bold text-nile-900 transition">15</button>
+            <button onclick="setConvValue(35)" class="px-2.5 py-1 rounded-lg bg-sand-soft hover-gold-400 text-xs font-bold text-nile-900 transition">35</button>
+            <button onclick="setConvValue(75)" class="px-2.5 py-1 rounded-lg bg-sand-soft hover-gold-400 text-xs font-bold text-nile-900 transition">75</button>
+            <button onclick="setConvValue(150)" class="px-2.5 py-1 rounded-lg bg-sand-soft hover-gold-400 text-xs font-bold text-nile-900 transition">150</button>
+            <button onclick="setConvValue(250)" class="px-2.5 py-1 rounded-lg bg-sand-soft hover-gold-400 text-xs font-bold text-nile-900 transition">250</button>
+            <button onclick="setConvValue(500)" class="px-2.5 py-1 rounded-lg bg-sand-soft hover-gold-400 text-xs font-bold text-nile-900 transition">500</button>
+            <button onclick="setConvValue(1200)" class="px-2.5 py-1 rounded-lg bg-sand-soft hover-gold-400 text-xs font-bold text-nile-900 transition">1200</button>
+          </div>
+
+          <!-- 轉換結果顯示區 -->
+          <div class="grad-nile-card text-white rounded-2xl p-5 text-center space-y-3 shadow-inner border-2 border-gold-500/40">
+            <div class="text-xs text-gold-400 tracking-widest uppercase">埃及標價 / 車牌長相</div>
+            <div id="convArabicNum" class="arabic-num text-6xl sm:text-7xl font-extrabold text-white tracking-wider py-1">
+              ٢٥٠
+            </div>
+            <div class="bg-white/10 rounded-xl p-3 space-y-1">
+              <div id="convArabicText" class="arabic-text text-xl font-bold text-gold-400">مائتان وخمسون</div>
+              <div id="convEgyptianGuide" class="text-sm text-slate-200 font-medium">埃及口語：Meetayn wa khamseen (美鐵恩 哇 坎姆辛)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側：埃及旅遊神隊友 —— 看到阿拉伯數字點按反查！ -->
+        <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-sand space-y-4">
+          <h2 class="text-lg font-black text-nile-900 flex items-center gap-2">
+            <span>👀</span> 街頭看圖反查鍵盤（看標價/車牌專用）
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600">
+            在埃及看到菜單、標價或 Uber 車牌看不懂？直接照著長相點按下方鍵盤，立刻幫你翻譯成數字！
+          </p>
+
+          <!-- 反查顯示框 -->
+          <div class="bg-papyrus rounded-2xl p-4 border-2 border-sand flex items-center justify-between gap-3">
+            <div class="space-y-0.5">
+              <div class="text-xs text-slate-500">你點選的阿拉伯數字</div>
+              <div id="reverseArabicDisplay" class="arabic-num text-3xl font-extrabold text-nile-900 min-h-[2.5rem]">—</div>
+            </div>
+            <div class="text-2xl text-gold-500 font-black">➔</div>
+            <div class="text-right space-y-0.5">
+              <div class="text-xs text-slate-500">翻譯結果</div>
+              <div id="reverseWesternDisplay" class="text-3xl font-black text-terracotta min-h-[2.5rem]">—</div>
+            </div>
+          </div>
+
+          <!-- 阿拉伯數字鍵盤 -->
+          <div class="grid grid-cols-5 gap-2.5">
+            <button onclick="appendReverseDigit('١', '1')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">١</button>
+            <button onclick="appendReverseDigit('٢', '2')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">٢</button>
+            <button onclick="appendReverseDigit('٣', '3')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">٣</button>
+            <button onclick="appendReverseDigit('٤', '4')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">٤</button>
+            <button onclick="appendReverseDigit('٥', '5')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">٥</button>
+            <button onclick="appendReverseDigit('٦', '6')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">٦</button>
+            <button onclick="appendReverseDigit('٧', '7')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">٧</button>
+            <button onclick="appendReverseDigit('٨', '8')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">٨</button>
+            <button onclick="appendReverseDigit('٩', '9')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">٩</button>
+            <button onclick="appendReverseDigit('٠', '0')" class="arabic-num py-3 rounded-xl bg-sand-soft hover-gold-400 text-2xl font-extrabold text-nile-900 shadow-sm active:scale-95 transition">٠</button>
+          </div>
+
+          <div class="flex gap-2">
+            <button onclick="clearReverseKeypad()" class="flex-1 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-sm transition">
+              清除重來
+            </button>
+            <button onclick="speakReverseResult()" class="flex-1 py-2.5 rounded-xl bg-nile-800 hover-nile-900 text-gold-400 font-bold text-sm transition flex items-center justify-center gap-1.5">
+              <span>🔊</span> 聽這組數字發音
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 分頁 5：埃及旅遊實戰與聽力測驗 ==================== -->
+    <section id="section-travel" class="hidden space-y-6">
+      <!-- 實戰模擬測驗區 -->
+      <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-sand space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-nile-900 flex items-center gap-2">
+              <span>🏺</span> 哈利利市集＆旅遊聽力實戰測驗
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600">
+              訓練自己 3 秒內看懂埃及標價與車牌，並聽懂老闆報價與常用招呼語！
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="setQuizMode('read')" id="qmode-read"
+              class="qmode-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-nile-800 text-gold-400 shadow">
+              👀 看標價/車牌
+            </button>
+            <button onclick="setQuizMode('listen')" id="qmode-listen"
+              class="qmode-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sand text-nile-900">
+              👂 聽老闆報價
+            </button>
+            <button onclick="setQuizMode('phrase')" id="qmode-phrase"
+              class="qmode-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sand text-nile-900">
+              💬 聽旅遊常用句
+            </button>
+          </div>
+        </div>
+
+        <!-- 題目展示框 -->
+        <div class="grad-nile-card rounded-2xl p-6 text-center text-white space-y-4 relative overflow-hidden">
+          <div id="quizScenarioTag" class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-400 text-xs font-bold border border-gold-400/30">
+            🚕 情境：確認你的 Uber 車牌號碼
+          </div>
+
+          <div id="quizPromptArea" class="py-2">
+          </div>
+
+          <div class="flex justify-center gap-3 flex-wrap">
+            <button onclick="playQuizAudio()"
+              class="px-4 py-2 rounded-xl bg-gold-500 hover-gold-400 text-nile-900 font-extrabold text-sm shadow transition flex items-center gap-1.5">
+              <span>🔊</span> 再聽一次發音
+            </button>
+            <span class="px-3 py-2 rounded-xl bg-white/10 text-xs font-bold flex items-center">
+              連勝紀錄：🔥 <span id="quizStreak" class="ml-1 text-gold-400">0</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- 四選一選項 -->
+        <div id="quizOptions" class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        </div>
+
+        <!-- 答題回饋 -->
+        <div id="quizFeedback" class="hidden rounded-xl p-3 text-center text-sm font-bold"></div>
+      </div>
+
+      <!-- 易混淆數字地雷指南 -->
+      <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-sand space-y-3">
+        <h3 class="text-base sm:text-lg font-black text-nile-900 flex items-center gap-2">
+          <span>⚠️</span> 台灣旅客在埃及最容易看錯的 4 組數字！
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+          <div class="p-3.5 rounded-xl bg-red-50 border border-red-200 flex items-center gap-3">
+            <div class="arabic-num text-3xl font-black text-red-700 bg-white px-3 py-1 rounded-lg shadow-sm">٠ / ٥</div>
+            <div>
+              <div class="font-bold text-red-900">「點」是 0，「圓圈」是 5！</div>
+              <div class="text-xs text-red-700">看到 ٥٠ 千萬別以為是 500 或 00，它是 <strong>50</strong>！</div>
+            </div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 flex items-center gap-3">
+            <div class="arabic-num text-3xl font-black text-amber-800 bg-white px-3 py-1 rounded-lg shadow-sm">٦</div>
+            <div>
+              <div class="font-bold text-amber-900">長得像 7 的其實是 6！</div>
+              <div class="text-xs text-amber-800">記得往左撇的 ٦ 是 <strong>6</strong>，真正的 7 是向上開口的 V (٧)。</div>
+            </div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-200 flex items-center gap-3">
+            <div class="arabic-num text-3xl font-black text-nile-800 bg-white px-3 py-1 rounded-lg shadow-sm">٧ / ٨</div>
+            <div>
+              <div class="font-bold text-nile-900">V 是 7（勝利），倒 V 是 8（帳篷）</div>
+              <div class="text-xs text-nile-700">開口朝上 ٧ = <strong>7</strong>，開口朝下 ٨ = <strong>8</strong>（像中文的八）。</div>
+            </div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center gap-3">
+            <div class="arabic-num text-3xl font-black text-emerald-800 bg-white px-3 py-1 rounded-lg shadow-sm">٢ / ٣</div>
+            <div>
+              <div class="font-bold text-emerald-900">兩個齒是 2，三個齒是 3</div>
+              <div class="text-xs text-emerald-800">數上面的小勾勾：٢ 兩個端點 = <strong>2</strong>，٣ 三個端點 = <strong>3</strong>。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 快速複習精選短句（並導引至完整會話分頁） -->
+      <div class="bg-white rounded-2xl p-5 shadow-md border-2 border-sand space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base sm:text-lg font-black text-nile-900 flex items-center gap-2">
+            <span>💬</span> 市集必學 6 句高頻短句速查
+          </h3>
+          <button onclick="switchTab('phrases')"
+            class="px-3.5 py-1.5 rounded-xl bg-nile-800 hover-nile-900 text-gold-400 text-xs font-bold shadow transition">
+            查看全部 39 句旅遊會話 ➔
+          </button>
+        </div>
+        <div id="travelPhrasesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 過關祝賀彈窗 -->
+  <div id="winModal" class="hidden fixed inset-0 z-50 bg-nile-900/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl border-4 border-gold-400 space-y-4">
+      <div class="text-5xl">🏆🐪✨</div>
+      <h3 class="text-2xl font-black text-nile-900">太神啦！法老級過關！</h3>
+      <p class="text-sm text-slate-600">
+        你成功配對了所有卡片，一月底去埃及玩絕對溝通無礙、超有自信！
+      </p>
+      <div class="bg-papyrus rounded-2xl p-3 flex justify-around border border-sand">
+        <div>
+          <div class="text-xs text-slate-500">總翻牌次數</div>
+          <div id="winMoves" class="text-xl font-black text-terracotta">0</div>
+        </div>
+        <div>
+          <div class="text-xs text-slate-500">完成時間</div>
+          <div id="winTime" class="text-xl font-black text-gold-600">00:00</div>
+        </div>
+      </div>
+      <div class="flex gap-2 pt-2">
+        <button onclick="closeWinModal()" class="flex-1 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-sm transition">
+          關閉
+        </button>
+        <button onclick="closeWinModal(); startMemoryGame();" class="flex-1 py-2.5 rounded-xl grad-gold-btn text-white font-bold text-sm shadow-md transition">
+          再玩一局
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 大字出示卡彈窗（在埃及現場直接把手機螢幕秀給當地人看） -->
+  <div id="bigCardModal" class="hidden fixed inset-0 z-50 bg-nile-900/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeBigCard()">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 text-center shadow-2xl border-4 border-gold-400 space-y-5" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between">
+        <span class="px-3 py-1 rounded-full bg-sand text-nile-900 text-xs font-extrabold">📱 埃及現場出示卡</span>
+        <button onclick="closeBigCard()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold">✕</button>
+      </div>
+
+      <div class="grad-nile-card rounded-2xl p-6 space-y-3 border-2 border-gold-500/50">
+        <div id="bigCardAr" class="arabic-text text-4xl sm:text-5xl font-extrabold text-white leading-relaxed">
+          صباح الخير
+        </div>
+        <div id="bigCardRoman" class="text-sm font-bold text-gold-400">Sabah el-kheir</div>
+      </div>
+
+      <div class="space-y-1">
+        <div id="bigCardZh" class="text-2xl font-black text-nile-900">早安</div>
+        <div id="bigCardSound" class="text-base font-extrabold text-terracotta">諧音：薩巴赫 艾爾海爾</div>
+        <div id="bigCardExtra" class="text-xs text-slate-600 bg-papyrus border border-sand rounded-xl p-3 mt-2 text-left leading-relaxed"></div>
+      </div>
+
+      <div class="flex gap-2">
+        <button id="bigCardSpeakBtn" onclick="speakBigCard(this)"
+          class="relative flex-1 py-3 rounded-xl grad-gold-btn text-white font-extrabold text-base shadow-md transition flex items-center justify-center gap-2">
+          <span>🔊</span> 大聲朗讀給對方聽
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 輕量提示 Toast -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-nile-900 text-gold-400 px-5 py-2.5 rounded-full text-sm font-bold shadow-xl border border-gold-500/40 opacity-0 pointer-events-none transition-opacity duration-300">
+    提示訊息
+  </div>
+
+  <footer class="text-center py-4 text-xs text-slate-500">
+    祝你一月底的埃及之旅順利愉快！🐪🏛️ 建議開啟手機媒體音量搭配使用。
+  </footer>
+
+  <!-- ==================== 核心邏輯腳本 ==================== -->
+  <script>
+    /* =========================================================================
+       1. 完整數字資料庫 (0~9, 10~19, 20~90, 100~1000)
+    ========================================================================= */
+    const NUMBER_DATA = {
+      basic: [
+        { val: 0, arNum: '٠', tts: 'صفر', arWord: 'صِفر', egRoman: 'Sefr', zhSound: '塞夫勒', tip: '是一個「小圓點」，千萬別跟 5 (٥) 搞混！' },
+        { val: 1, arNum: '١', tts: 'واحد', arWord: 'واحد', egRoman: 'Wahed', zhSound: '瓦黑德', tip: '跟我們平常寫的 1 一樣是一條直線！' },
+        { val: 2, arNum: '٢', tts: 'اثنان', arWord: 'اتنين', egRoman: 'Etneen', zhSound: '艾特寧', tip: '向右轉的 2，上面有「2 個端點」。' },
+        { val: 3, arNum: '٣', tts: 'ثلاثة', arWord: 'تلاتة', egRoman: 'Talata', zhSound: '塔拉塔', tip: '像皇冠或三叉戟，上面有「3 個端點」。' },
+        { val: 4, arNum: '٤', tts: 'أربعة', arWord: 'أربعة', egRoman: 'Arba‘a', zhSound: '阿爾巴阿', tip: '長得像「反過來的數字 3」，記憶：3 反過來加 1 就是 4！' },
+        { val: 5, arNum: '٥', tts: 'خمسة', arWord: 'خمسة', egRoman: 'Khamsa', zhSound: '坎姆薩', tip: '像圓圈或愛心，最容易誤看成 0，記住「空心圓是 5」！' },
+        { val: 6, arNum: '٦', tts: 'ستة', arWord: 'ستة', egRoman: 'Setta', zhSound: '塞塔', tip: '大陷阱！長得超像 7，記住「往左看的 7 其實是 6」！' },
+        { val: 7, arNum: '٧', tts: 'سبعة', arWord: 'سبعة', egRoman: 'Sab‘a', zhSound: '薩巴阿', tip: '開口朝上的 V 字形，勝利（Victory）比七！' },
+        { val: 8, arNum: '٨', tts: 'ثمانية', arWord: 'تمانية', egRoman: 'Tamanya', zhSound: '塔曼雅', tip: '開口朝下像帳篷，也像中文國字的「八」！' },
+        { val: 9, arNum: '٩', tts: 'تسعة', arWord: 'تسعة', egRoman: 'Tes‘a', zhSound: '鐵薩阿', tip: '跟我們的 9 長得幾乎一模一樣，超好認！' }
+      ],
+      teens: [
+        { val: 10, arNum: '١٠', tts: 'عشرة', arWord: 'عشرة', egRoman: '‘Ashara', zhSound: '阿沙拉', tip: '左邊 1 (١) + 右邊 0 (٠) = 10。數字一樣由左往右讀！' },
+        { val: 11, arNum: '١١', tts: 'أحد عشر', arWord: 'حداشر', egRoman: 'Hedashar', zhSound: '黑達沙爾', tip: '兩個 1 並排，埃及口語尾音都有 -ashar（十幾）。' },
+        { val: 12, arNum: '١٢', tts: 'اثنا عشر', arWord: 'اتناشر', egRoman: 'Etnashar', zhSound: '艾特納沙爾', tip: '2 (Etneen) + 10 (ashar) 結合。' },
+        { val: 13, arNum: '١٣', tts: 'ثلاثة عشر', arWord: 'تلاتاشر', egRoman: 'Talatashar', zhSound: '塔拉塔沙爾', tip: '3 (Talata) + ashar。' },
+        { val: 14, arNum: '١٤', tts: 'أربعة عشر', arWord: 'أربعتاشر', egRoman: 'Arba‘tashar', zhSound: '阿爾巴塔沙爾', tip: '4 (Arba‘a) + tashar。' },
+        { val: 15, arNum: '١٥', tts: 'خمسة عشر', arWord: 'خمستاشر', egRoman: 'Khamastashar', zhSound: '坎姆思塔沙爾', tip: '超常用！15 埃鎊買水或小點心，注意圓圈是 5。' },
+        { val: 16, arNum: '١٦', tts: 'ستة عشر', arWord: 'ستاشر', egRoman: 'Settashar', zhSound: '塞塔沙爾', tip: '左邊 1 右邊 6，別誤看成 17 囉！' },
+        { val: 17, arNum: '١٧', tts: 'سبعة عشر', arWord: 'سبعتاشر', egRoman: 'Saba‘tashar', zhSound: '薩巴塔沙爾', tip: '左邊 1 右邊 V (7)。' },
+        { val: 18, arNum: '١٨', tts: 'ثمانية عشر', arWord: 'تمنتاشر', egRoman: 'Tamantashar', zhSound: '塔曼塔沙爾', tip: '左邊 1 右邊 八 (8)。' },
+        { val: 19, arNum: '١٩', tts: 'تسعة عشر', arWord: 'تسعتاشر', egRoman: 'Tesa‘tashar', zhSound: '鐵薩塔沙爾', tip: '左邊 1 右邊 9。' }
+      ],
+      tens: [
+        { val: 20, arNum: '٢٠', tts: 'عشرون', arWord: 'عشرين', egRoman: '‘Eshreen', zhSound: '艾許林', tip: '20 埃鎊是埃及非常常見的紙鈔與小費面額！' },
+        { val: 30, arNum: '٣٠', tts: 'ثلاثون', arWord: 'تلاتين', egRoman: 'Talateen', zhSound: '塔拉庭', tip: '整十位數在埃及口語結尾都是 -een（音似「英/庭」）。' },
+        { val: 40, arNum: '٤٠', tts: 'أربعون', arWord: 'أربعين', egRoman: 'Arba‘een', zhSound: '阿爾巴英', tip: '反 3 (٤) 加上小點 (٠) = 40。' },
+        { val: 50, arNum: '٥٠', tts: 'خمسون', arWord: 'خمسين', egRoman: 'Khamseen', zhSound: '坎姆辛', tip: '50 埃鎊大鈔！殺價最常聽到的數字之一。' },
+        { val: 60, arNum: '٦٠', tts: 'ستون', arWord: 'ستين', egRoman: 'Setteen', zhSound: '塞庭', tip: '注意 ٦٠ 是 60，不是 70！' },
+        { val: 70, arNum: '٧٠', tts: 'سبعون', arWord: 'سبعين', egRoman: 'Sab‘een', zhSound: '薩巴英', tip: 'V (٧) 加上點 (٠) = 70。' },
+        { val: 80, arNum: '٨٠', tts: 'ثمانون', arWord: 'تمانين', egRoman: 'Tamaneen', zhSound: '塔曼寧', tip: '八 (٨) 加上點 (٠) = 80。' },
+        { val: 90, arNum: '٩٠', tts: 'تسعون', arWord: 'تسعين', egRoman: 'Tes‘een', zhSound: '鐵薩英', tip: '9 (٩) 加上點 (٠) = 90。' }
+      ],
+      hundreds: [
+        { val: 100, arNum: '١٠٠', tts: 'مائة', arWord: 'مية', egRoman: 'Meya', zhSound: '美亞', tip: '100 埃鎊紙鈔！埃及人講 100 簡短有力：Meya！' },
+        { val: 200, arNum: '٢٠٠', tts: 'مائتان', arWord: 'ميتين', egRoman: 'Meetayn', zhSound: '美鐵恩', tip: '200 埃鎊是目前最大面額紙鈔，市集購物超常用！' },
+        { val: 300, arNum: '٣٠٠', tts: 'ثلاثمائة', arWord: 'تلتمية', egRoman: 'Toltomeya', zhSound: '透偷美亞', tip: '3 (Tolt) + 100 (Meya)。' },
+        { val: 400, arNum: '٤٠٠', tts: 'أربعمائة', arWord: 'ربعمية', egRoman: 'Rob‘omeya', zhSound: '羅波美亞', tip: '4 (Rob‘) + 100 (Meya)。' },
+        { val: 500, arNum: '٥٠٠', tts: 'خمسمائة', arWord: 'خمسمية', egRoman: 'Khomsomeya', zhSound: '康姆索美亞', tip: '一個圓圈加兩個點 (٥٠٠) = 500！' },
+        { val: 600, arNum: '٦٠٠', tts: 'ستمائة', arWord: 'ستمية', egRoman: 'Sottomeya', zhSound: '索偷美亞', tip: '6 (Sotto) + 100 (Meya)，別看成 700！' },
+        { val: 700, arNum: '٧٠٠', tts: 'سبعمائة', arWord: 'سبعمية', egRoman: 'Sob‘omeya', zhSound: '索波美亞', tip: '7 (Sob‘o) + 100 (Meya)。' },
+        { val: 800, arNum: '٨٠٠', tts: 'ثمانمائة', arWord: 'تمنمية', egRoman: 'Tomnomeya', zhSound: '通諾美亞', tip: '8 (Tomno) + 100 (Meya)。' },
+        { val: 900, arNum: '٩٠٠', tts: 'تسعمائة', arWord: 'تسعمية', egRoman: 'Tos‘omeya', zhSound: '透索美亞', tip: '9 (Tos‘o) + 100 (Meya)。' },
+        { val: 1000, arNum: '١٠٠٠', tts: 'ألف', arWord: 'ألف', egRoman: 'Alf', zhSound: '阿爾夫', tip: '1000（一千）！例如景點包車或飯店押金常聽到。' }
+      ]
+    };
+
+    const CATEGORY_TIPS = {
+      basic: '💡 <strong>0～9 基礎重點</strong>：只要把這 10 個符號記熟，所有阿拉伯數字都能一眼看懂！特別留意 <strong>٠(0)、٥(5)、٦(6)、٧(7)、٨(8)</strong> 這五個最容易混淆的字形。',
+      teens: '💡 <strong>10～19 進階重點</strong>：阿拉伯文雖然從右往左寫，但數字<strong>從左往右讀</strong>！11～19 的埃及口語結尾都是 <strong>-ashar（沙爾）</strong>。',
+      tens: '💡 <strong>20～90 殺價必學</strong>：整十位數在埃及口語結尾都是 <strong>-een（英/庭）</strong>。如果是 25，念法是「個位 + wa + 十位」，例如 25 = Khamsa wa ‘Eshreen（5 和 20）。',
+      hundreds: '💡 <strong>100～1000 旅遊大額消費</strong>：100 是 <strong>Meya</strong>，200 是 <strong>Meetayn</strong>，300～900 結尾都是 <strong>-omeya</strong>，1000 是 <strong>Alf</strong>。看懂這些就能輕鬆看懂餐廳帳單與門票！'
+    };
+
+    /* =========================================================================
+       2. 埃及旅遊 39 句完整常用會話資料庫（問候禮貌・購物殺價・交通餐廳應急）
+    ========================================================================= */
+    const PHRASE_DATA = [
+      // ---- 問候與禮貌 (15句) ----
+      {
+        id: 'g01', cat: 'greetings', tag: '必背見面禮',
+        zh: '您好 / 祝你平安',
+        ar: 'السلام عليكم',
+        tts: 'السلام عليكم',
+        roman: 'As-salamu alaykum',
+        zhSound: '阿薩拉姆 阿萊庫姆',
+        reply: 'وعليكم السلام（瓦 阿萊庫姆 薩拉姆）',
+        tip: '全埃及最萬用、最有禮貌的打招呼！無論男女老少、進店或見面都適用，對方這樣問候你時記得回「瓦 阿萊庫姆 薩拉姆」。'
+      },
+      {
+        id: 'g02', cat: 'greetings', tag: '親切問候',
+        zh: '哈囉 / 你好',
+        ar: 'أهلاً',
+        tts: 'أهلاً وسهلاً',
+        roman: 'Ahlan（熱情版：Ahlan wa sahlan）',
+        zhSound: '阿赫蘭',
+        reply: 'أهلاً بيك（對男：阿赫蘭 比克）/ أهلاً بيكي（對女：阿赫蘭 比基）',
+        tip: '就像英文的 Hi / Hello，輕鬆自然！在飯店櫃檯、商店或遇見導遊時說這句非常親切。'
+      },
+      {
+        id: 'g03', cat: 'greetings', tag: '必背問候',
+        zh: '早安',
+        ar: 'صباح الخير',
+        tts: 'صباح الخير',
+        roman: 'Sabah el-kheir',
+        zhSound: '薩巴赫 艾爾海爾',
+        reply: 'صباح النور（薩巴赫 艾爾努爾）',
+        tip: '早上吃早餐、遇到司機或導遊必說！字面意思是「美好的早晨」。'
+      },
+      {
+        id: 'g04', cat: 'greetings', tag: '神回覆',
+        zh: '早安（回應對方用）',
+        ar: 'صباح النور',
+        tts: 'صباح النور',
+        roman: 'Sabah el-noor',
+        zhSound: '薩巴赫 艾爾努爾',
+        reply: '',
+        tip: '埃及早安是「成對的」！當別人先跟你說 Sabah el-kheir，你回這句「光明的早晨」，當地人一定會超驚喜大讚你！'
+      },
+      {
+        id: 'g05', cat: 'greetings', tag: '日間問候',
+        zh: '午安（祝你白天愉快）',
+        ar: 'نهارك سعيد',
+        tts: 'نهارك سعيد',
+        roman: 'Naharak sa‘eed',
+        zhSound: '納哈拉克 薩伊德',
+        reply: 'سعيد مبارك（薩伊德 莫巴拉克）',
+        tip: '中午到太陽下山前都能用！到了下午三四點後，埃及人通常就會直接改用「晚安 / 傍晚好 (Masa’ el-kheir)」。'
+      },
+      {
+        id: 'g06', cat: 'greetings', tag: '必背問候',
+        zh: '晚安 / 傍晚好（見面問候）',
+        ar: 'مساء الخير',
+        tts: 'مساء الخير',
+        roman: 'Masa’ el-kheir',
+        zhSound: '馬薩 艾爾海爾',
+        reply: 'مساء النور（馬薩 艾爾努爾）',
+        tip: '類似英文 Good evening，下午傍晚到晚上見面打招呼用。別人這樣問候你時，一樣可以把結尾換成「艾爾努爾」回覆！'
+      },
+      {
+        id: 'g07', cat: 'greetings', tag: '睡前道別',
+        zh: '晚安（晚上道別 / 祝好夢）',
+        ar: 'تصبح على خير',
+        tts: 'تصبح على خير',
+        roman: 'Tesbah ‘ala kheir',
+        zhSound: '鐵斯巴赫 阿拉 海爾',
+        reply: 'وإنت من أهله（溫塔 門 阿赫洛）',
+        tip: '類似英文 Good night，晚上結束行程回飯店、跟朋友或導遊道別時使用。'
+      },
+      {
+        id: 'g08', cat: 'greetings', tag: '埃及口語',
+        zh: '你好嗎？',
+        ar: 'إزيك؟',
+        tts: 'إِزَّيَّك؟',
+        roman: 'Ezzayak?（對女：Ezzayek?）',
+        zhSound: '艾札亞克？（對女：艾札耶克？）',
+        reply: 'الحمد لله（阿爾 漢姆杜 里拉）',
+        tip: '超道地的埃及日常口語！跟司機或店家聊開時說這句，瞬間拉近距離。'
+      },
+      {
+        id: 'g09', cat: 'greetings', tag: '必學回覆',
+        zh: '我很好，謝天謝地',
+        ar: 'الحمد لله',
+        tts: 'الحمد لله',
+        roman: 'Al-hamdu lillah',
+        zhSound: '阿爾 漢姆杜 里拉',
+        reply: '',
+        tip: '當埃及人問你「你好嗎？」時，最標準且受歡迎的回答就是這句！'
+      },
+      {
+        id: 'g10', cat: 'greetings', tag: '使用率 No.1',
+        zh: '謝謝',
+        ar: 'شكراً',
+        tts: 'شكراً',
+        roman: 'Shukran',
+        zhSound: '舒克蘭',
+        reply: 'عفواً（阿夫萬）',
+        tip: '全趟旅程講最多次的單字！搭配微笑與點頭，在埃及暢行無阻。'
+      },
+      {
+        id: 'g11', cat: 'greetings', tag: '必背禮貌',
+        zh: '非常感謝',
+        ar: 'شكراً جزيلاً',
+        tts: 'شكراً جزيلاً',
+        roman: 'Shukran gazeelan',
+        zhSound: '舒克蘭 嘎齊蘭',
+        reply: 'عفواً（阿夫萬）',
+        tip: '埃及口語會把字母「ج」發成硬音 G（嘎齊蘭），用來感謝導遊、飯店人員或熱心幫忙的人超有誠意！'
+      },
+      {
+        id: 'g12', cat: 'greetings', tag: '禮貌回應',
+        zh: '不客氣',
+        ar: 'عفواً',
+        tts: 'عفواً',
+        roman: '‘Afwan',
+        zhSound: '阿夫萬',
+        reply: '',
+        tip: '別人對你說「舒克蘭」時的優雅回應，發音短促好記！'
+      },
+      {
+        id: 'g13', cat: 'greetings', tag: '萬用起手式',
+        zh: '請問 / 麻煩一下 / 借過',
+        ar: 'لو سمحت',
+        tts: 'لو سمحت',
+        roman: 'Law samaht',
+        zhSound: '勞 薩馬赫特',
+        reply: '',
+        tip: '叫服務生、問路、請人借過、跟老闆問價前加上這句「勞 薩馬赫特」，超加分！'
+      },
+      {
+        id: 'g14', cat: 'greetings', tag: '日常禮貌',
+        zh: '對不起 / 不好意思',
+        ar: 'آسف / آسفة',
+        tts: 'آسف',
+        roman: 'Asef（男）/ Asfa（女）',
+        zhSound: '阿塞夫 / 阿斯法',
+        reply: 'مفيش مشكلة（馬菲許 莫許凱拉：沒關係）',
+        tip: '不小心撞到人或表達歉意時說；男生說「阿塞夫」，女生說「阿斯法」。'
+      },
+      {
+        id: 'g15', cat: 'greetings', tag: '道別必備',
+        zh: '再見',
+        ar: 'مع السلامة',
+        tts: 'مع السلامة',
+        roman: 'Ma‘a es-salama',
+        zhSound: '馬阿 薩拉馬',
+        reply: 'الله يسلمك（願主保佑你平安）',
+        tip: '字面意思是「願平安伴隨你」，離開店家或下車向司機道別時必用。'
+      },
+
+      // ---- 購物殺價必備 (12句) ----
+      {
+        id: 's01', cat: 'shopping', tag: '市集第一句',
+        zh: '請問這個多少錢？',
+        ar: 'بكام ده؟',
+        tts: 'بِكَام دَه؟',
+        roman: 'Bikam da?',
+        zhSound: '比坎姆 達？',
+        reply: '',
+        tip: '指著想買的商品直接問！逛哈利利市集、買水果、買紀念品必背。'
+      },
+      {
+        id: 's02', cat: 'shopping', tag: '殺價靈魂',
+        zh: '太貴了啦！',
+        ar: 'غالي أوي!',
+        tts: 'غَالِي أَوِي',
+        roman: 'Ghali awi!',
+        zhSound: '加利 阿威！',
+        reply: '',
+        tip: '殺價起手式！老闆開出觀光客價時，笑著喊一句「加利 阿威！」，老闆馬上知道你是內行。'
+      },
+      {
+        id: 's03', cat: 'shopping', tag: '殺價必備',
+        zh: '可以便宜一點嗎？',
+        ar: 'ممكن أرخص شوية؟',
+        tts: 'مُمكِن أَرخَص شُوَيَّة؟',
+        roman: 'Momken arkhas shwaya?',
+        zhSound: '夢肯 阿爾卡斯 許瓦亞？',
+        reply: '',
+        tip: 'shwaya 是「一點點」。想輕鬆議價時，用這句搭配上方的「殺價組合器」超好用！'
+      },
+      {
+        id: 's04', cat: 'shopping', tag: '進階殺價',
+        zh: '最後底價是多少？',
+        ar: 'آخر كلام كام؟',
+        tts: 'آخِر كَلَام كَام؟',
+        roman: 'Akher kalam kam?',
+        zhSound: '阿克爾 卡蘭 坎姆？',
+        reply: '',
+        tip: '字面意思是「最後一句話多少？」，拉鋸太久時直接問老闆真實底價！'
+      },
+      {
+        id: 's05', cat: 'shopping', tag: '購買點餐',
+        zh: '我要這個',
+        ar: 'عايز ده / عايزة ده',
+        tts: 'عَايِز دَه',
+        roman: '‘Ayez da（男）/ ‘Ayza da（女）',
+        zhSound: '阿耶茲 達 / 阿耶札 達',
+        reply: '',
+        tip: '決定要買或點餐時，指著東西說這句就對了！女生說「阿耶札 達」。'
+      },
+      {
+        id: 's06', cat: 'shopping', tag: '防推銷神器',
+        zh: '我只是看看，謝謝',
+        ar: 'بتفرج بس، شكراً',
+        tts: 'بَتفَرَّج بَس، شُكراً',
+        roman: 'Batfarrag bas, shukran',
+        zhSound: '巴特法拉格 巴斯，舒克蘭',
+        reply: '',
+        tip: '進店想自在逛逛、不想被緊迫盯人推銷時，笑著說這句超有效。'
+      },
+      {
+        id: 's07', cat: 'shopping', tag: '拒絕護身符',
+        zh: '不用了，謝謝',
+        ar: 'لا شكراً',
+        tts: 'لا شكراً',
+        roman: 'La, shukran',
+        zhSound: '拉，舒克蘭',
+        reply: '',
+        tip: '埃及旅遊必備護身符！面對路邊兜售、騎駱駝、小販推銷，微笑堅定說這句並繼續往前走。'
+      },
+      {
+        id: 's08', cat: 'shopping', tag: '付款確認',
+        zh: '可以刷卡嗎？',
+        ar: 'ممكن أدفع بالفيزا؟',
+        tts: 'مُمكِن أَدفَع بِالفِيزَا؟',
+        roman: 'Momken adfa‘ bel-visa?',
+        zhSound: '夢肯 阿德法 貝爾菲薩？',
+        reply: '',
+        tip: '埃及人習慣把所有信用卡統稱「Visa（菲薩）」，買香精、莎草紙或餐廳消費前先問清楚！'
+      },
+      {
+        id: 's09', cat: 'shopping', tag: '找零必備',
+        zh: '我沒有零錢',
+        ar: 'معيش فكة',
+        tts: 'مَعِيش فَكَّة',
+        roman: 'Ma‘eesh fakka',
+        zhSound: '馬伊許 法卡',
+        reply: '',
+        tip: 'fakka 是「零錢」。埃及非常缺小額紙鈔，付現前常會聽到這句，自己也要多留 10～50 埃鎊小鈔。'
+      },
+      {
+        id: 's10', cat: 'shopping', tag: '貨幣單位',
+        zh: '埃鎊（埃及貨幣）',
+        ar: 'جنيه',
+        tts: 'جنيه مصري',
+        roman: 'Geneh',
+        zhSound: '吉內',
+        reply: '',
+        tip: '報價時加在數字後面！例如 50 埃鎊是「Khamseen geneh（坎姆辛 吉內）」。'
+      },
+      {
+        id: 's11', cat: 'shopping', tag: '餐廳結帳',
+        zh: '麻煩結帳（買單）',
+        ar: 'الحساب لو سمحت',
+        tts: 'الحساب لو سمحت',
+        roman: 'El-hesab law samaht',
+        zhSound: '艾爾 赫薩布 勞薩馬赫特',
+        reply: '',
+        tip: '在餐廳、水煙咖啡廳吃完想買單時，向服務生招手說這句超道地！'
+      },
+      {
+        id: 's12', cat: 'shopping', tag: '稱讚加分',
+        zh: '很好看 / 太讚了！',
+        ar: 'حلو أوي!',
+        tts: 'حِلو أَوِي',
+        roman: 'Helw awi!',
+        zhSound: '赫魯 阿威！',
+        reply: '',
+        tip: '誇讚商品漂亮、餐廳好吃都通用！先誇老闆的東西好看，氣氛融洽更好談價錢。'
+      },
+
+      // ---- 交通・餐廳・萬用應急 (12句) ----
+      {
+        id: 't01', cat: 'survival', tag: '基礎必背',
+        zh: '是 / 對的',
+        ar: 'أيوه',
+        tts: 'أَيوَة',
+        roman: 'Aywa',
+        zhSound: '艾瓦',
+        reply: '',
+        tip: '埃及口語最常用的「Yes」，發音簡單俐落。'
+      },
+      {
+        id: 't02', cat: 'survival', tag: '基礎必背',
+        zh: '不是 / 不要',
+        ar: 'لا',
+        tts: 'لا',
+        roman: 'La',
+        zhSound: '拉',
+        reply: '',
+        tip: '明確表達「No」，加上「舒克蘭」變成「La, shukran（不用了謝謝）」更禮貌。'
+      },
+      {
+        id: 't03', cat: 'survival', tag: '高頻口頭禪',
+        zh: '好的 / 沒問題 (OK)',
+        ar: 'ماشي',
+        tts: 'مَاشِي',
+        roman: 'Mashi',
+        zhSound: '馬希',
+        reply: '',
+        tip: '埃及人最愛用的 OK！成交價錢、答應行程或確認 Uber 路線時說一聲「馬希」超在地！'
+      },
+      {
+        id: 't04', cat: 'survival', tag: '行程實用',
+        zh: '請等一下',
+        ar: 'استنى شوية',
+        tts: 'اِستَنَّى شُوَيَّة',
+        roman: 'Estanna shwaya',
+        zhSound: '艾斯塔納 許瓦亞',
+        reply: '',
+        tip: '拍美照、拿護照或請司機稍等片刻時立刻派上用場。'
+      },
+      {
+        id: 't05', cat: 'survival', tag: '搭車必備',
+        zh: '請停在這裡，謝謝',
+        ar: 'على جنب هنا، شكراً',
+        tts: 'عَلَى جَنب هِنَا، شُكراً',
+        roman: '‘Ala ganb hena, shukran',
+        zhSound: '阿拉 甘布 赫納，舒克蘭',
+        reply: '',
+        tip: '在開羅搭 Uber 或計程車抵達飯店門口、餐廳旁時，請司機靠邊停的實用金句！'
+      },
+      {
+        id: 't06', cat: 'survival', tag: '旅遊剛需',
+        zh: '請問洗手間在哪裡？',
+        ar: 'فين الحمام لو سمحت؟',
+        tts: 'فِين الحَمَّام لَو سَمَحت؟',
+        roman: 'Fein el-hammam law samaht?',
+        zhSound: '菲恩 艾爾漢曼 勞薩馬赫特？',
+        reply: '',
+        tip: '必背救命句！溫馨提醒：埃及景點廁所常有阿姨看守，記得準備 5～10 埃鎊小鈔與面紙。'
+      },
+      {
+        id: 't07', cat: 'survival', tag: '沙漠必備',
+        zh: '請問給我一瓶水',
+        ar: 'عايز مية لو سمحت',
+        tts: 'عَايِز مَيَّة لَو سَمَحت',
+        roman: '‘Ayez maya law samaht',
+        zhSound: '阿耶茲 馬亞 勞薩馬赫特',
+        reply: '',
+        tip: 'maya 就是「水」。埃及氣候乾燥，隨時買密封瓶裝礦泉水最安心！'
+      },
+      {
+        id: 't08', cat: 'survival', tag: '點餐實用',
+        zh: '不要辣',
+        ar: 'من غير شطة',
+        tts: 'مِن غِير شَطَّة',
+        roman: 'Men gheir shatta',
+        zhSound: '門 蓋爾 沙塔',
+        reply: '',
+        tip: 'shatta 是辣醬！吃埃及國民美食庫莎麗 (Koshary) 或街頭烤肉怕辣必說。'
+      },
+      {
+        id: 't09', cat: 'survival', tag: '稱讚美食',
+        zh: '這餐太好吃了！',
+        ar: 'الأكل حلو أوي!',
+        tts: 'الأَكل حِلو أَوِي',
+        roman: 'El-akl helw awi!',
+        zhSound: '艾爾阿克爾 赫魯 阿威！',
+        reply: '',
+        tip: '吃完飯讚美餐廳老闆或廚師，對方一定會非常開心！'
+      },
+      {
+        id: 't10', cat: 'survival', tag: '拍照必用',
+        zh: '可以幫我拍張照嗎？',
+        ar: 'ممكن صورة لو سمحت؟',
+        tts: 'مُمكِن صُورَة لَو سَمَحت؟',
+        roman: 'Momken soora law samaht?',
+        zhSound: '夢肯 蘇拉 勞薩馬赫特？',
+        reply: '',
+        tip: '在金字塔或神廟想留影時很有用（提醒：景點若遇到主動拿你手機拍照的陌生人，拍完可能會索取小費喔）。'
+      },
+      {
+        id: 't11', cat: 'survival', tag: '溝通救星',
+        zh: '我聽不懂（不會阿拉伯語）',
+        ar: 'مش فاهم / مش فاهمة',
+        tts: 'مِش فَاهِم',
+        roman: 'Mesh fahem（男）/ Mesh fahma（女）',
+        zhSound: '米許 法赫姆 / 米許 法赫馬',
+        reply: '',
+        tip: '對方講太快聽不懂時，笑著搖頭說這句，通常就會改用簡單英文或計算機按數字溝通。'
+      },
+      {
+        id: 't12', cat: 'survival', tag: '當地文化',
+        zh: '天意 / 希望如此',
+        ar: 'إن شاء الله',
+        tts: 'إن شاء الله',
+        roman: 'Insha’Allah',
+        zhSound: '因沙拉',
+        reply: '',
+        tip: '埃及文化靈魂用語！聊到明天行程、願望或道別時常聽到，聽懂了會覺得特別親切。'
+      }
+    ];
+
+    const PHRASE_CATEGORY_TIPS = {
+      greetings: '👋 <strong>問候小秘訣</strong>：埃及人的早安、晚安與平安問候都是「成對」的！只要學會回覆 <strong>Sabah el-noor（早安）</strong>、<strong>Masa’ el-noor（晚安）</strong> 與 <strong>Shukran gazeelan（非常感謝）</strong>，當地人立刻對你刮目相看！',
+      shopping: '🛍️ <strong>埃及市集殺價心法</strong>：保持微笑、當作交朋友！先問 <strong>Bikam da?（多少錢）</strong>，聽到太高就笑喊 <strong>Ghali awi!（太貴了）</strong>，再用下方「殺價組合器」報出你的理想價格。不買時微笑說 <strong>La, shukran</strong> 離開即可！',
+      survival: '🚕 <strong>一月底去埃及小提醒</strong>：一月是埃及最舒服的旅遊旺季，白天溫暖乾燥、早晚偏涼記得帶外套！把「洗手間」、「停車」、「買水」與「Mashi (OK)」先練熟，自由行或跟團都超方便。',
+      all: '📚 <strong>全部 39 句總覽</strong>：可用上方搜尋框快速查找關鍵字，或點擊每張卡片右上角的 <strong>⭐</strong> 把你最想先背起來的句子收進「我的必背收藏」。',
+      favorites: '⭐ <strong>我的必背收藏夾</strong>：上飛機前專攻這裡就夠了！點一下任何句子卡片上的星星即可加入或移除收藏。'
+    };
+
+    /* =========================================================================
+       3. 語音引擎 (Web Speech API) 與 遊戲合成音效 (Web Audio API)
+    ========================================================================= */
+    let speechRate = 1.0;
+    let sfxEnabled = true;
+    let preferredArabicVoice = null;
+    let audioCtx = null;
+
+    function loadVoices() {
+      if (!('speechSynthesis' in window)) return;
+      const voices = window.speechSynthesis.getVoices();
+      if (!voices.length) return;
+
+      preferredArabicVoice =
+        voices.find(v => v.lang.toLowerCase() === 'ar-eg') ||
+        voices.find(v => v.lang.toLowerCase().startsWith('ar-sa')) ||
+        voices.find(v => v.lang.toLowerCase().startsWith('ar'));
+
+      const banner = document.getElementById('voiceBanner');
+      if (!preferredArabicVoice) {
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    if ('speechSynthesis' in window) {
+      loadVoices();
+      window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+
+    function speakArabic(text, btnElement = null) {
+      if (!('speechSynthesis' in window)) {
+        showToast('您的瀏覽器不支援語音朗讀功能');
+        return;
+      }
+      try {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = preferredArabicVoice ? preferredArabicVoice.lang : 'ar-SA';
+        if (preferredArabicVoice) {
+          utterance.voice = preferredArabicVoice;
+        }
+        utterance.rate = speechRate;
+        utterance.pitch = 1.0;
+
+        if (btnElement) {
+          btnElement.classList.add('speaking-ring');
+          utterance.onend = () => btnElement.classList.remove('speaking-ring');
+          utterance.onerror = () => btnElement.classList.remove('speaking-ring');
+        }
+
+        window.speechSynthesis.speak(utterance);
+      } catch (err) {
+        console.error('語音播放錯誤:', err);
+      }
+    }
+
+    function toggleSpeechRate() {
+      speechRate = speechRate === 1.0 ? 0.72 : 1.0;
+      document.getElementById('speedLabel').textContent = speechRate === 1.0 ? '正常 1.0x' : '慢速 0.7x';
+      showToast(speechRate === 1.0 ? '已切換為正常語速' : '已切換為慢速清晰發音');
+    }
+
+    function toggleSfx() {
+      sfxEnabled = !sfxEnabled;
+      document.getElementById('btnToggleSfx').textContent = sfxEnabled ? '🔔 音效: 開' : '🔕 音效: 關';
+    }
+
+    function playSfx(type) {
+      if (!sfxEnabled) return;
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        if (type === 'flip') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, now);
+          osc.frequency.exponentialRampToValueAtTime(760, now + 0.08);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+          osc.start(now);
+          osc.stop(now + 0.09);
+        } else if (type === 'match') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(587.33, now);
+          osc.frequency.setValueAtTime(880.0, now + 0.1);
+          gain.gain.setValueAtTime(0.16, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+          osc.start(now);
+          osc.stop(now + 0.32);
+        } else if (type === 'wrong') {
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(220, now);
+          osc.frequency.linearRampToValueAtTime(165, now + 0.18);
+          gain.gain.setValueAtTime(0.08, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+          osc.start(now);
+          osc.stop(now + 0.2);
+        } else if (type === 'win') {
+          const notes = [523.25, 659.25, 783.99, 1046.5];
+          notes.forEach((freq, i) => {
+            const o = audioCtx.createOscillator();
+            const g = audioCtx.createGain();
+            o.type = 'triangle';
+            o.connect(g);
+            g.connect(audioCtx.destination);
+            o.frequency.setValueAtTime(freq, now + i * 0.1);
+            g.gain.setValueAtTime(0.15, now + i * 0.1);
+            g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.1 + 0.35);
+            o.start(now + i * 0.1);
+            o.stop(now + i * 0.1 + 0.35);
+          });
+        }
+      } catch (e) {}
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('opacity-0'), 2200);
+    }
+
+    /* =========================================================================
+       4. 分頁切換管理
+    ========================================================================= */
+    function switchTab(tabName) {
+      stopAutoPlay();
+      stopPhraseAutoPlay();
+      const sections = ['flashcards', 'phrases', 'game', 'converter', 'travel'];
+      sections.forEach(s => {
+        document.getElementById(`section-${s}`).classList.toggle('hidden', s !== tabName);
+        const btn = document.getElementById(`tab-${s}`);
+        if (s === tabName) {
+          btn.classList.add('bg-gold-500', 'text-nile-900', 'shadow');
+          btn.classList.remove('text-slate-200', 'hover-nile-700');
+        } else {
+          btn.classList.remove('bg-gold-500', 'text-nile-900', 'shadow');
+          btn.classList.add('text-slate-200', 'hover-nile-700');
+        }
+      });
+
+      if (tabName === 'game' && !gameInitialized) {
+        startMemoryGame();
+      }
+      if (tabName === 'travel' && !quizInitialized) {
+        nextQuizQuestion();
+      }
+    }
+
+    /* =========================================================================
+       5. 分頁一：完整數字字卡與自動依序朗讀
+    ========================================================================= */
+    let currentCategory = 'basic';
+    let autoPlayTimer = null;
+    let isAutoPlaying = false;
+
+    function selectCategory(cat) {
+      stopAutoPlay();
+      currentCategory = cat;
+
+      ['basic', 'teens', 'tens', 'hundreds'].forEach(c => {
+        const btn = document.getElementById(`cat-${c}`);
+        if (c === cat) {
+          btn.className = 'cat-btn px-4 py-2 rounded-xl text-sm font-bold transition shadow-sm bg-nile-800 text-gold-400 border-2 border-nile-800';
+        } else {
+          btn.className = 'cat-btn px-4 py-2 rounded-xl text-sm font-bold transition shadow-sm bg-white text-nile-800 border-2 border-sand hover-border-gold';
+        }
+      });
+
+      document.getElementById('categoryTip').innerHTML = CATEGORY_TIPS[cat];
+      renderFlashcards(cat);
+    }
+
+    function renderFlashcards(cat) {
+      const grid = document.getElementById('flashcardGrid');
+      const items = NUMBER_DATA[cat];
+      grid.innerHTML = '';
+
+      items.forEach((item, idx) => {
+        const cardWrap = document.createElement('div');
+        cardWrap.id = `fc-${cat}-${idx}`;
+        cardWrap.className = 'perspective-1000 h-52 sm:h-56 cursor-pointer select-none';
+
+        cardWrap.innerHTML = `
+          <div class="card-inner relative w-full h-full transform-style-3d rounded-2xl shadow-md hover:shadow-lg transition-shadow" onclick="flipFlashcard(this, '${cat}', ${idx})">
+            <!-- 正面 -->
+            <div class="absolute inset-0 backface-hidden bg-white rounded-2xl border-2 border-sand p-3 flex flex-col items-center justify-between">
+              <div class="w-full flex items-center justify-between">
+                <span class="px-2 py-0.5 rounded-lg bg-sand-soft text-nile-900 font-black text-sm">${item.val}</span>
+                <button type="button" onclick="event.stopPropagation(); speakNumberCard('${cat}', ${idx}, this)"
+                  class="relative w-9 h-9 rounded-full bg-gold-500 hover-gold-400 text-white flex items-center justify-center shadow active:scale-90 transition"
+                  title="聽阿拉伯語發音">
+                  🔊
+                </button>
+              </div>
+              <div class="arabic-num text-5xl sm:text-6xl font-extrabold text-nile-900 leading-none my-1">
+                ${item.arNum}
+              </div>
+              <div class="text-center w-full">
+                <div class="text-xs font-extrabold text-terracotta truncate">${item.zhSound}</div>
+                <div class="text-[11px] text-slate-400 mt-0.5">點卡片翻面看口訣 ↻</div>
+              </div>
+            </div>
+
+            <!-- 背面 -->
+            <div class="absolute inset-0 backface-hidden rotate-y-180 grad-nile-card text-white rounded-2xl border-2 border-gold-500 p-3.5 flex flex-col justify-between">
+              <div class="flex items-center justify-between border-b border-white/15 pb-1.5">
+                <span class="text-sm font-black text-gold-400">${item.val} (<span class="arabic-num">${item.arNum}</span>)</span>
+                <button type="button" onclick="event.stopPropagation(); speakNumberCard('${cat}', ${idx}, this)"
+                  class="relative w-8 h-8 rounded-full bg-gold-500 text-nile-900 flex items-center justify-center text-xs font-bold shadow">
+                  🔊
+                </button>
+              </div>
+              <div class="text-center space-y-0.5 my-1">
+                <div class="arabic-text text-lg font-bold text-white">${item.arWord}</div>
+                <div class="text-xs text-gold-400 font-bold">${item.egRoman}</div>
+                <div class="text-xs text-amber-200">諧音：${item.zhSound}</div>
+              </div>
+              <div class="text-[11px] leading-snug text-slate-200 bg-white/10 rounded-lg p-2">
+                ${item.tip}
+              </div>
+            </div>
+          </div>
+        `;
+        grid.appendChild(cardWrap);
+      });
+    }
+
+    function speakNumberCard(cat, idx, btnEl) {
+      const item = NUMBER_DATA[cat][idx];
+      if (item) speakArabic(item.tts, btnEl);
+    }
+
+    function flipFlashcard(innerEl, cat, idx) {
+      playSfx('flip');
+      innerEl.classList.toggle('rotate-y-180');
+      const item = NUMBER_DATA[cat][idx];
+      if (item) speakArabic(item.tts);
+    }
+
+    function toggleAutoPlayCategory() {
+      if (isAutoPlaying) {
+        stopAutoPlay();
+        return;
+      }
+      isAutoPlaying = true;
+      document.getElementById('autoPlayIcon').textContent = '⏹️';
+      document.getElementById('autoPlayText').textContent = '停止依序朗讀';
+
+      const items = NUMBER_DATA[currentCategory];
+      let idx = 0;
+
+      function playNext() {
+        if (!isAutoPlaying || idx >= items.length) {
+          stopAutoPlay();
+          return;
+        }
+        document.querySelectorAll('#flashcardGrid > div').forEach(el => {
+          el.classList.remove('autoplay-highlight');
+        });
+        const cardEl = document.getElementById(`fc-${currentCategory}-${idx}`);
+        if (cardEl) {
+          cardEl.classList.add('autoplay-highlight');
+          cardEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        speakArabic(items[idx].tts);
+        idx++;
+        autoPlayTimer = setTimeout(playNext, speechRate < 1 ? 2100 : 1650);
+      }
+
+      playNext();
+    }
+
+    function stopAutoPlay() {
+      isAutoPlaying = false;
+      clearTimeout(autoPlayTimer);
+      const icon = document.getElementById('autoPlayIcon');
+      const text = document.getElementById('autoPlayText');
+      if (icon) icon.textContent = '▶️';
+      if (text) text.textContent = '依序朗讀本區';
+      document.querySelectorAll('#flashcardGrid > div').forEach(el => {
+        el.classList.remove('autoplay-highlight');
+      });
+    }
+
+    /* =========================================================================
+       6. 分頁二：埃及旅遊常用會話（分類、搜尋、收藏、大字出示、殺價組合器）
+    ========================================================================= */
+    let currentPhraseCategory = 'greetings';
+    let favoritePhraseIds = new Set(['g01', 'g03', 'g10', 'g11', 's01', 's02', 's07']);
+    let phraseAutoPlayTimer = null;
+    let isPhraseAutoPlaying = false;
+    let activeBigCardData = null;
+
+    function loadFavorites() {
+      try {
+        const saved = localStorage.getItem('egypt_arabic_favs');
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed)) {
+            favoritePhraseIds = new Set(parsed);
+          }
+        }
+      } catch (e) {}
+      updateFavCount();
+    }
+
+    function saveFavorites() {
+      try {
+        localStorage.setItem('egypt_arabic_favs', JSON.stringify(Array.from(favoritePhraseIds)));
+      } catch (e) {}
+      updateFavCount();
+    }
+
+    function updateFavCount() {
+      const el = document.getElementById('favCount');
+      if (el) el.textContent = String(favoritePhraseIds.size);
+    }
+
+    function toggleFavoritePhrase(id) {
+      playSfx('flip');
+      if (favoritePhraseIds.has(id)) {
+        favoritePhraseIds.delete(id);
+        showToast('已從必背收藏移除');
+      } else {
+        favoritePhraseIds.add(id);
+        showToast('⭐ 已加入我的必背收藏！');
+      }
+      saveFavorites();
+      renderPhraseCards();
+    }
+
+    function selectPhraseCategory(cat) {
+      stopPhraseAutoPlay();
+      currentPhraseCategory = cat;
+
+      ['greetings', 'shopping', 'survival', 'all', 'favorites'].forEach(c => {
+        const btn = document.getElementById(`pcat-${c}`);
+        if (!btn) return;
+        if (c === cat) {
+          btn.className = 'pcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm bg-nile-800 text-gold-400 border-2 border-nile-800';
+        } else {
+          btn.className = 'pcat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm bg-white text-nile-800 border-2 border-sand hover-border-gold';
+        }
+      });
+
+      document.getElementById('phraseCategoryTip').innerHTML = PHRASE_CATEGORY_TIPS[cat];
+
+      // 購物分類或全部顯示時，呈現「殺價實戰組合器」
+      const builderBox = document.getElementById('bargainBuilderBox');
+      if (cat === 'shopping' || cat === 'all') {
+        builderBox.classList.remove('hidden');
+      } else {
+        builderBox.classList.add('hidden');
+      }
+
+      renderPhraseCards();
+    }
+
+    function getFilteredPhrases() {
+      const keyword = (document.getElementById('phraseSearch')?.value || '').trim().toLowerCase();
+      return PHRASE_DATA.filter(p => {
+        if (currentPhraseCategory === 'favorites' && !favoritePhraseIds.has(p.id)) return false;
+        if (currentPhraseCategory !== 'all' && currentPhraseCategory !== 'favorites' && p.cat !== currentPhraseCategory) return false;
+        if (!keyword) return true;
+        return (
+          p.zh.toLowerCase().includes(keyword) ||
+          p.roman.toLowerCase().includes(keyword) ||
+          p.zhSound.toLowerCase().includes(keyword) ||
+          p.ar.includes(keyword) ||
+          p.tip.toLowerCase().includes(keyword)
+        );
+      });
+    }
+
+    function renderPhraseCards() {
+      const grid = document.getElementById('phrasesGrid');
+      const items = getFilteredPhrases();
+      grid.innerHTML = '';
+
+      if (items.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-2xl p-8 text-center border-2 border-sand space-y-2">
+            <div class="text-3xl">🏜️</div>
+            <div class="font-bold text-nile-900">找不到符合條件的句子</div>
+            <div class="text-xs text-slate-500">試試切換其他分類，或清空搜尋欄吧！</div>
+          </div>
+        `;
+        return;
+      }
+
+      items.forEach(p => {
+        const isFav = favoritePhraseIds.has(p.id);
+        const card = document.createElement('div');
+        card.id = `phrase-card-${p.id}`;
+        card.className = 'bg-white rounded-2xl p-4 shadow-sm hover:shadow-md border-2 border-sand hover-border-gold transition flex flex-col justify-between gap-3';
+
+        card.innerHTML = `
+          <div class="space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <div class="space-y-0.5">
+                <span class="inline-block px-2 py-0.5 rounded-full bg-sand-soft text-nile-800 text-[11px] font-bold">${p.tag}</span>
+                <h3 class="text-base sm:text-lg font-black text-nile-900 leading-snug">${p.zh}</h3>
+              </div>
+              <div class="flex items-center gap-1.5 flex-shrink-0">
+                <button type="button" onclick="toggleFavoritePhrase('${p.id}')"
+                  class="w-9 h-9 rounded-full ${isFav ? 'bg-amber-100 text-amber-500 border border-amber-300' : 'bg-slate-100 text-slate-400 hover:text-amber-500'} flex items-center justify-center text-base transition"
+                  title="${isFav ? '移除收藏' : '加入必背收藏'}">
+                  ${isFav ? '⭐' : '☆'}
+                </button>
+                <button type="button" onclick="speakPhraseById('${p.id}', this)"
+                  class="relative w-10 h-10 rounded-full bg-gold-500 hover-gold-400 text-white flex items-center justify-center shadow active:scale-90 transition"
+                  title="聽阿拉伯語發音">
+                  🔊
+                </button>
+              </div>
+            </div>
+
+            <!-- 阿拉伯文與讀音框 -->
+            <div class="bg-papyrus rounded-xl p-3 border border-sand space-y-1 cursor-pointer" onclick="speakPhraseById('${p.id}')">
+              <div class="arabic-text text-2xl sm:text-3xl font-extrabold text-nile-900 leading-snug">${p.ar}</div>
+              <div class="text-xs sm:text-sm font-bold text-nile-700">${p.roman}</div>
+              <div class="text-sm font-extrabold text-terracotta">諧音：${p.zhSound}</div>
+            </div>
+
+            ${p.reply ? `
+              <div class="text-xs bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-xl px-3 py-2">
+                <strong>💬 對方這樣說時怎麼回：</strong>${p.reply}
+              </div>
+            ` : ''}
+
+            <p class="text-xs text-slate-600 leading-relaxed">${p.tip}</p>
+          </div>
+
+          <div class="pt-1 flex items-center justify-end gap-2 border-t border-slate-100">
+            <button type="button" onclick="openPhraseBigCard('${p.id}')"
+              class="px-3 py-1.5 rounded-lg bg-nile-800 hover-nile-900 text-gold-400 text-xs font-bold transition flex items-center gap-1">
+              <span>📱</span> 大字給當地人看
+            </button>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function speakPhraseById(id, btnEl = null) {
+      const p = PHRASE_DATA.find(item => item.id === id);
+      if (p) speakArabic(p.tts, btnEl);
+    }
+
+    // 依序朗讀目前篩選的會話
+    function toggleAutoPlayPhrases() {
+      if (isPhraseAutoPlaying) {
+        stopPhraseAutoPlay();
+        return;
+      }
+      const items = getFilteredPhrases();
+      if (!items.length) {
+        showToast('目前分類沒有可朗讀的句子');
+        return;
+      }
+
+      isPhraseAutoPlaying = true;
+      document.getElementById('phraseAutoIcon').textContent = '⏹️';
+      document.getElementById('phraseAutoText').textContent = '停止依序朗讀';
+
+      let idx = 0;
+      function playNext() {
+        if (!isPhraseAutoPlaying || idx >= items.length) {
+          stopPhraseAutoPlay();
+          return;
+        }
+        document.querySelectorAll('#phrasesGrid > div').forEach(el => {
+          el.classList.remove('autoplay-highlight');
+        });
+        const cardEl = document.getElementById(`phrase-card-${items[idx].id}`);
+        if (cardEl) {
+          cardEl.classList.add('autoplay-highlight');
+          cardEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        speakArabic(items[idx].tts);
+        idx++;
+        phraseAutoPlayTimer = setTimeout(playNext, speechRate < 1 ? 3200 : 2500);
+      }
+
+      playNext();
+    }
+
+    function stopPhraseAutoPlay() {
+      isPhraseAutoPlaying = false;
+      clearTimeout(phraseAutoPlayTimer);
+      const icon = document.getElementById('phraseAutoIcon');
+      const text = document.getElementById('phraseAutoText');
+      if (icon) icon.textContent = '▶️';
+      if (text) text.textContent = '依序朗讀本分類';
+      document.querySelectorAll('#phrasesGrid > div').forEach(el => {
+        el.classList.remove('autoplay-highlight');
+      });
+    }
+
+    // 大字出示卡彈窗
+    function openPhraseBigCard(id) {
+      const p = PHRASE_DATA.find(item => item.id === id);
+      if (!p) return;
+      openBigCardWithData({
+        ar: p.ar,
+        tts: p.tts,
+        roman: p.roman,
+        zh: p.zh,
+        zhSound: p.zhSound,
+        extra: (p.reply ? `💬 常見回覆：${p.reply}\n` : '') + `💡 ${p.tip}`
+      });
+    }
+
+    function openBigCardWithData(data) {
+      activeBigCardData = data;
+      document.getElementById('bigCardAr').textContent = data.ar;
+      document.getElementById('bigCardRoman').textContent = data.roman;
+      document.getElementById('bigCardZh').textContent = data.zh;
+      document.getElementById('bigCardSound').textContent = `諧音：${data.zhSound}`;
+      const extraEl = document.getElementById('bigCardExtra');
+      extraEl.textContent = data.extra || '';
+      extraEl.classList.toggle('hidden', !data.extra);
+      document.getElementById('bigCardModal').classList.remove('hidden');
+      speakArabic(data.tts);
+    }
+
+    function speakBigCard(btnEl) {
+      if (activeBigCardData) speakArabic(activeBigCardData.tts, btnEl);
+    }
+
+    function closeBigCard() {
+      document.getElementById('bigCardModal').classList.add('hidden');
+    }
+
+    // 殺價實戰組合器
+    function setBargainPrice(v) {
+      document.getElementById('bargainPriceInput').value = v;
+      updateBargainBuilder();
+      speakBargainSentence();
+    }
+
+    function getBargainSentenceInfo() {
+      const inputEl = document.getElementById('bargainPriceInput');
+      let val = parseInt(inputEl?.value, 10);
+      if (isNaN(val) || val < 1) val = 1;
+      if (val > 5000) {
+        val = 5000;
+        inputEl.value = 5000;
+      }
+      const numInfo = numberToArabicInfo(val);
+      const eastNum = toEasternArabic(val);
+      return {
+        val,
+        ar: `ممكن ${eastNum} جنيه؟`,
+        tts: `ممكن ${numInfo.arText} جنيه؟`,
+        roman: `Momken ${numInfo.egRomanShort} geneh?`,
+        zhSound: `夢肯 ${numInfo.egZhShort} 吉內？`,
+        zh: `可以算 ${val} 埃鎊嗎？`
+      };
+    }
+
+    function updateBargainBuilder() {
+      const info = getBargainSentenceInfo();
+      document.getElementById('bargainZhText').textContent = `「${info.zh}」`;
+      document.getElementById('bargainArText').textContent = info.ar;
+      document.getElementById('bargainPronText').textContent = `${info.roman} ・ ${info.zhSound}`;
+    }
+
+    function speakBargainSentence(btnEl = null) {
+      const info = getBargainSentenceInfo();
+      speakArabic(info.tts, btnEl);
+    }
+
+    function openBargainBigCard() {
+      const info = getBargainSentenceInfo();
+      openBigCardWithData({
+        ar: info.ar,
+        tts: info.tts,
+        roman: info.roman,
+        zh: info.zh,
+        zhSound: info.zhSound,
+        extra: `💡 直接把這個大字畫面秀給老闆看，或按下方大聲朗讀！(${info.val} EGP = ${toEasternArabic(info.val)})`
+      });
+    }
+
+    /* =========================================================================
+       7. 分頁三：有聲翻牌記憶遊戲（含旅遊常用句關卡！）
+    ========================================================================= */
+    let gameInitialized = false;
+    let gameLevel = 'basic';
+    let gameCards = [];
+    let flippedCards = [];
+    let matchedPairs = 0;
+    let totalPairs = 6;
+    let moves = 0;
+    let isBoardLocked = false;
+    let gameTimerInterval = null;
+    let gameSeconds = 0;
+
+    function setGameLevel(lvl) {
+      gameLevel = lvl;
+      ['basic', 'teens', 'hundreds', 'mix', 'phrases'].forEach(l => {
+        const btn = document.getElementById(`lvl-${l}`);
+        if (l === lvl) {
+          btn.className = 'lvl-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-nile-800 text-gold-400 transition shadow';
+        } else {
+          btn.className = 'lvl-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-sand-soft text-nile-900 hover-sand transition';
+        }
+      });
+      startMemoryGame();
+    }
+
+    function startMemoryGame() {
+      gameInitialized = true;
+      clearInterval(gameTimerInterval);
+      gameSeconds = 0;
+      moves = 0;
+      matchedPairs = 0;
+      flippedCards = [];
+      isBoardLocked = false;
+      gameCards = [];
+
+      if (gameLevel === 'phrases') {
+        totalPairs = 6;
+        const pool = [...PHRASE_DATA].sort(() => Math.random() - 0.5).slice(0, totalPairs);
+        pool.forEach(p => {
+          gameCards.push({
+            id: `${p.id}-ar`,
+            pairKey: p.id,
+            display: p.ar,
+            sub: p.zhSound,
+            isArabic: true,
+            isPhrase: true,
+            tts: p.tts
+          });
+          gameCards.push({
+            id: `${p.id}-zh`,
+            pairKey: p.id,
+            display: p.zh,
+            sub: p.roman.split('（')[0],
+            isArabic: false,
+            isPhrase: true,
+            tts: p.tts
+          });
+        });
+      } else {
+        let pool = [];
+        if (gameLevel === 'basic') {
+          pool = [...NUMBER_DATA.basic];
+          totalPairs = 6;
+        } else if (gameLevel === 'teens') {
+          pool = [...NUMBER_DATA.teens, ...NUMBER_DATA.tens];
+          totalPairs = 6;
+        } else if (gameLevel === 'hundreds') {
+          pool = [...NUMBER_DATA.hundreds];
+          totalPairs = 6;
+        } else {
+          pool = [...NUMBER_DATA.basic, ...NUMBER_DATA.tens, ...NUMBER_DATA.hundreds];
+          totalPairs = 8;
+        }
+
+        pool.sort(() => Math.random() - 0.5);
+        const selected = pool.slice(0, totalPairs);
+
+        selected.forEach(item => {
+          gameCards.push({
+            id: `${item.val}-ar`,
+            pairKey: String(item.val),
+            display: item.arNum,
+            sub: '埃及數字',
+            isArabic: true,
+            isPhrase: false,
+            tts: item.tts
+          });
+          gameCards.push({
+            id: `${item.val}-west`,
+            pairKey: String(item.val),
+            display: String(item.val),
+            sub: item.zhSound,
+            isArabic: false,
+            isPhrase: false,
+            tts: item.tts
+          });
+        });
+      }
+
+      gameCards.sort(() => Math.random() - 0.5);
+
+      document.getElementById('gameMatches').textContent = '0';
+      document.getElementById('gameTotalPairs').textContent = String(totalPairs);
+      document.getElementById('gameMoves').textContent = '0';
+      document.getElementById('gameTimer').textContent = '00:00';
+
+      gameTimerInterval = setInterval(() => {
+        gameSeconds++;
+        document.getElementById('gameTimer').textContent = formatTime(gameSeconds);
+      }, 1000);
+
+      renderMemoryBoard();
+    }
+
+    function renderMemoryBoard() {
+      const board = document.getElementById('memoryBoard');
+      board.innerHTML = '';
+
+      gameCards.forEach((card, index) => {
+        const cardEl = document.createElement('div');
+        cardEl.className = 'perspective-1000 h-28 sm:h-32 cursor-pointer select-none';
+        cardEl.dataset.index = index;
+
+        let displayClass = '';
+        if (card.isPhrase) {
+          displayClass = card.isArabic
+            ? 'arabic-text text-xl sm:text-2xl text-nile-900 font-extrabold leading-snug text-center'
+            : 'text-sm sm:text-base text-terracotta font-black leading-snug text-center';
+        } else {
+          displayClass = card.isArabic
+            ? 'arabic-num text-4xl sm:text-5xl text-nile-900 font-extrabold leading-none'
+            : 'text-3xl sm:text-4xl text-terracotta font-extrabold leading-none';
+        }
+
+        cardEl.innerHTML = `
+          <div class="mem-inner relative w-full h-full transform-style-3d rounded-2xl shadow-md" onclick="handleCardClick(${index}, this)">
+            <!-- 卡背 -->
+            <div class="absolute inset-0 backface-hidden grad-nile-card rounded-2xl border-2 border-gold-500/70 flex flex-col items-center justify-center p-2 hover-border-gold transition">
+              <div class="text-2xl sm:text-3xl">${card.isPhrase ? '🐪' : '🏺'}</div>
+              <div class="text-[10px] text-gold-400 font-bold tracking-widest mt-1">EGYPT</div>
+            </div>
+            <!-- 卡面 -->
+            <div class="mem-front absolute inset-0 backface-hidden rotate-y-180 ${card.isArabic ? 'bg-amber-50 border-gold-500' : 'bg-white border-nile-700'} rounded-2xl border-2 flex flex-col items-center justify-center p-2.5">
+              <div class="${displayClass}">
+                ${card.display}
+              </div>
+              <div class="text-[11px] font-bold text-slate-500 mt-1.5 flex items-center gap-1 max-w-full truncate">
+                <span>🔊</span> <span class="truncate">${card.sub}</span>
+              </div>
+            </div>
+          </div>
+        `;
+        board.appendChild(cardEl);
+      });
+    }
+
+    function handleCardClick(index, innerEl) {
+      if (isBoardLocked) return;
+      if (innerEl.classList.contains('rotate-y-180') || innerEl.dataset.matched === 'true') return;
+
+      const card = gameCards[index];
+
+      playSfx('flip');
+      innerEl.classList.add('rotate-y-180');
+      speakArabic(card.tts);
+
+      flippedCards.push({ index, card, el: innerEl });
+
+      if (flippedCards.length === 2) {
+        isBoardLocked = true;
+        moves++;
+        document.getElementById('gameMoves').textContent = String(moves);
+
+        const [first, second] = flippedCards;
+        if (first.card.pairKey === second.card.pairKey && first.card.isArabic !== second.card.isArabic) {
+          setTimeout(() => {
+            playSfx('match');
+            first.el.dataset.matched = 'true';
+            second.el.dataset.matched = 'true';
+            first.el.querySelector('.mem-front').classList.add('ring-4', 'ring-emerald-400', 'bg-emerald-50', 'animate-match');
+            second.el.querySelector('.mem-front').classList.add('ring-4', 'ring-emerald-400', 'bg-emerald-50', 'animate-match');
+
+            matchedPairs++;
+            document.getElementById('gameMatches').textContent = String(matchedPairs);
+            flippedCards = [];
+            isBoardLocked = false;
+
+            if (matchedPairs === totalPairs) {
+              clearInterval(gameTimerInterval);
+              setTimeout(() => {
+                playSfx('win');
+                document.getElementById('winMoves').textContent = String(moves);
+                document.getElementById('winTime').textContent = formatTime(gameSeconds);
+                document.getElementById('winModal').classList.remove('hidden');
+              }, 450);
+            }
+          }, 320);
+        } else {
+          setTimeout(() => {
+            playSfx('wrong');
+            first.el.classList.add('animate-shake');
+            second.el.classList.add('animate-shake');
+          }, 400);
+
+          setTimeout(() => {
+            first.el.classList.remove('rotate-y-180', 'animate-shake');
+            second.el.classList.remove('rotate-y-180', 'animate-shake');
+            flippedCards = [];
+            isBoardLocked = false;
+          }, 1250);
+        }
+      }
+    }
+
+    function closeWinModal() {
+      document.getElementById('winModal').classList.add('hidden');
+    }
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    /* =========================================================================
+       8. 分頁四：任意數字轉換器 (0~9999) 與 街頭反查鍵盤
+    ========================================================================= */
+    const EASTERN_DIGITS = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+
+    function toEasternArabic(num) {
+      return String(num).replace(/\d/g, d => EASTERN_DIGITS[Number(d)]);
+    }
+
+    function numberToArabicInfo(n) {
+      n = Math.max(0, Math.min(9999, Math.floor(Number(n) || 0)));
+
+      const onesAr = ['صفر', 'واحد', 'اثنان', 'ثلاثة', 'أربعة', 'خمسة', 'ستة', 'سبعة', 'ثمانية', 'تسعة'];
+      const onesRom = ['Sefr', 'Wahed', 'Etneen', 'Talata', 'Arba‘a', 'Khamsa', 'Setta', 'Sab‘a', 'Tamanya', 'Tes‘a'];
+      const onesZh = ['塞夫勒', '瓦黑德', '艾特寧', '塔拉塔', '阿爾巴阿', '坎姆薩', '塞塔', '薩巴阿', '塔曼雅', '鐵薩阿'];
+
+      const teensAr = ['عشرة', 'أحد عشر', 'اثنا عشر', 'ثلاثة عشر', 'أربعة عشر', 'خمسة عشر', 'ستة عشر', 'سبعة عشر', 'ثمانية عشر', 'تسعة عشر'];
+      const teensRom = ['‘Ashara', 'Hedashar', 'Etnashar', 'Talatashar', 'Arba‘tashar', 'Khamastashar', 'Settashar', 'Saba‘tashar', 'Tamantashar', 'Tesa‘tashar'];
+      const teensZh = ['阿沙拉', '黑達沙爾', '艾特納沙爾', '塔拉塔沙爾', '阿爾巴塔沙爾', '坎姆思塔沙爾', '塞塔沙爾', '薩巴塔沙爾', '塔曼塔沙爾', '鐵薩塔沙爾'];
+
+      const tensAr = ['', '', 'عشرون', 'ثلاثون', 'أربعون', 'خمسون', 'ستون', 'سبعون', 'ثمانون', 'تسعون'];
+      const tensRom = ['', '', '‘Eshreen', 'Talateen', 'Arba‘een', 'Khamseen', 'Setteen', 'Sab‘een', 'Tamaneen', 'Tes‘een'];
+      const tensZh = ['', '', '艾許林', '塔拉庭', '阿爾巴英', '坎姆辛', '塞庭', '薩巴英', '塔曼寧', '鐵薩英'];
+
+      const hundAr = ['', 'مائة', 'مائتان', 'ثلاثمائة', 'أربعمائة', 'خمسمائة', 'ستمائة', 'سبعمائة', 'ثمانمائة', 'تسعمائة'];
+      const hundRom = ['', 'Meya', 'Meetayn', 'Toltomeya', 'Rob‘omeya', 'Khomsomeya', 'Sottomeya', 'Sob‘omeya', 'Tomnomeya', 'Tos‘omeya'];
+      const hundZh = ['', '美亞', '美鐵恩', '透偷美亞', '羅波美亞', '康姆索美亞', '索偷美亞', '索波美亞', '通諾美亞', '透索美亞'];
+
+      const thouAr = ['', 'ألف', 'ألفان', 'ثلاثة آلاف', 'أربعة آلاف', 'خمسة آلاف', 'ستة آلاف', 'سبعة آلاف', 'ثمانية آلاف', 'تسعة آلاف'];
+      const thouRom = ['', 'Alf', 'Alfeen', 'Talat alaf', 'Arba‘ alaf', 'Khamas alaf', 'Sett alaf', 'Saba‘ alaf', 'Taman alaf', 'Tesa‘ alaf'];
+      const thouZh = ['', '阿爾夫', '阿爾芬', '塔拉特阿爾夫', '阿爾巴阿爾夫', '坎馬斯阿爾夫', '塞特阿爾夫', '薩巴阿爾夫', '塔曼阿爾夫', '鐵薩阿爾夫'];
+
+      if (n === 0) {
+        return {
+          arText: onesAr[0],
+          egText: `${onesRom[0]} (${onesZh[0]})`,
+          egRomanShort: onesRom[0],
+          egZhShort: onesZh[0]
+        };
+      }
+
+      const arParts = [];
+      const egParts = [];
+      const romParts = [];
+      const zhParts = [];
+
+      const th = Math.floor(n / 1000);
+      const hu = Math.floor((n % 1000) / 100);
+      const rem = n % 100;
+
+      if (th > 0) {
+        arParts.push(thouAr[th]);
+        egParts.push(`${thouRom[th]} (${thouZh[th]})`);
+        romParts.push(thouRom[th]);
+        zhParts.push(thouZh[th]);
+      }
+      if (hu > 0) {
+        arParts.push(hundAr[hu]);
+        egParts.push(`${hundRom[hu]} (${hundZh[hu]})`);
+        romParts.push(hundRom[hu]);
+        zhParts.push(hundZh[hu]);
+      }
+      if (rem > 0) {
+        if (rem < 10) {
+          arParts.push(onesAr[rem]);
+          egParts.push(`${onesRom[rem]} (${onesZh[rem]})`);
+          romParts.push(onesRom[rem]);
+          zhParts.push(onesZh[rem]);
+        } else if (rem < 20) {
+          arParts.push(teensAr[rem - 10]);
+          egParts.push(`${teensRom[rem - 10]} (${teensZh[rem - 10]})`);
+          romParts.push(teensRom[rem - 10]);
+          zhParts.push(teensZh[rem - 10]);
+        } else {
+          const t = Math.floor(rem / 10);
+          const o = rem % 10;
+          if (o === 0) {
+            arParts.push(tensAr[t]);
+            egParts.push(`${tensRom[t]} (${tensZh[t]})`);
+            romParts.push(tensRom[t]);
+            zhParts.push(tensZh[t]);
+          } else {
+            arParts.push(`${onesAr[o]} و${tensAr[t]}`);
+            egParts.push(`${onesRom[o]} (${onesZh[o]}) + wa + ${tensRom[t]} (${tensZh[t]})`);
+            romParts.push(`${onesRom[o]} wa ${tensRom[t]}`);
+            zhParts.push(`${onesZh[o]} 哇 ${tensZh[t]}`);
+          }
+        }
+      }
+
+      return {
+        arText: arParts.join(' و'),
+        egText: egParts.join('  wa  '),
+        egRomanShort: romParts.join(' wa '),
+        egZhShort: zhParts.join(' 哇 ')
+      };
+    }
+
+    function setConvValue(v) {
+      document.getElementById('convInput').value = v;
+      updateConverter();
+      speakConvertedNumber();
+    }
+
+    function updateConverter() {
+      const inputEl = document.getElementById('convInput');
+      let val = parseInt(inputEl.value, 10);
+      if (isNaN(val) || val < 0) val = 0;
+      if (val > 9999) {
+        val = 9999;
+        inputEl.value = 9999;
+      }
+
+      const info = numberToArabicInfo(val);
+      document.getElementById('convArabicNum').textContent = toEasternArabic(val);
+      document.getElementById('convArabicText').textContent = info.arText;
+      document.getElementById('convEgyptianGuide').textContent = `埃及口語：${info.egText}`;
+    }
+
+    function speakConvertedNumber() {
+      const val = parseInt(document.getElementById('convInput').value, 10) || 0;
+      const info = numberToArabicInfo(val);
+      speakArabic(info.arText);
+    }
+
+    let reverseArStr = '';
+    let reverseWestStr = '';
+
+    function appendReverseDigit(arChar, westChar) {
+      if (reverseWestStr.length >= 6) {
+        showToast('最多輸入 6 位數喔！');
+        return;
+      }
+      playSfx('flip');
+      reverseArStr += arChar;
+      reverseWestStr += westChar;
+      document.getElementById('reverseArabicDisplay').textContent = reverseArStr;
+      document.getElementById('reverseWesternDisplay').textContent = reverseWestStr;
+    }
+
+    function clearReverseKeypad() {
+      reverseArStr = '';
+      reverseWestStr = '';
+      document.getElementById('reverseArabicDisplay').textContent = '—';
+      document.getElementById('reverseWesternDisplay').textContent = '—';
+    }
+
+    function speakReverseResult() {
+      if (!reverseWestStr) {
+        showToast('請先點選上方的阿拉伯數字鍵盤');
+        return;
+      }
+      const num = parseInt(reverseWestStr, 10);
+      if (num <= 9999) {
+        speakArabic(numberToArabicInfo(num).arText);
+      } else {
+        speakArabic(reverseWestStr);
+      }
+    }
+
+    /* =========================================================================
+       9. 分頁五：埃及旅遊實戰測驗（支援 3 種模式：看數字、聽報價、聽旅遊句）
+    ========================================================================= */
+    let quizInitialized = false;
+    let quizMode = 'read'; // 'read' | 'listen' | 'phrase'
+    let currentQuizAnswer = null;
+    let currentQuizPhrase = null;
+    let currentQuizTts = '';
+    let quizStreak = 0;
+    let quizLocked = false;
+
+    const QUIZ_SCENARIOS = [
+      { tag: '🚕 情境：確認你的 Uber 車牌數字', unit: '', range: 'plate' },
+      { tag: '🏺 情境：哈利利市集紀念品標價', unit: ' EGP', range: 'price' },
+      { tag: '🍽️ 情境：開羅當地餐廳帳單金額', unit: ' EGP', range: 'price' },
+      { tag: '🎟️ 情境：金字塔與博物館門票票價', unit: ' EGP', range: 'price' }
+    ];
+
+    function setQuizMode(mode) {
+      quizMode = mode;
+      ['read', 'listen', 'phrase'].forEach(m => {
+        const btn = document.getElementById(`qmode-${m}`);
+        if (m === mode) {
+          btn.className = 'qmode-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-nile-800 text-gold-400 shadow';
+        } else {
+          btn.className = 'qmode-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sand text-nile-900';
+        }
+      });
+      nextQuizQuestion();
+    }
+
+    function nextQuizQuestion() {
+      quizInitialized = true;
+      quizLocked = false;
+      const feedback = document.getElementById('quizFeedback');
+      feedback.classList.add('hidden');
+
+      const promptArea = document.getElementById('quizPromptArea');
+      const optsContainer = document.getElementById('quizOptions');
+      optsContainer.innerHTML = '';
+
+      if (quizMode === 'phrase') {
+        document.getElementById('quizScenarioTag').textContent = '💬 聽力實戰：埃及人剛剛說了哪句話？';
+        const pool = [...PHRASE_DATA].sort(() => Math.random() - 0.5);
+        const target = pool[0];
+        const choices = pool.slice(0, 4).sort(() => Math.random() - 0.5);
+
+        currentQuizPhrase = target;
+        currentQuizAnswer = target.id;
+        currentQuizTts = target.tts;
+
+        promptArea.innerHTML = `
+          <button onclick="playQuizAudio()" class="w-20 h-20 rounded-full bg-gold-500 hover-gold-400 text-nile-900 text-3xl shadow-lg active:scale-95 transition mx-auto flex items-center justify-center">
+            🔊
+          </button>
+          <div class="arabic-text text-2xl sm:text-3xl font-extrabold text-gold-400 mt-3">${target.ar}</div>
+          <div class="text-xs text-slate-300 mt-1">聽聽看這句阿拉伯語是什麼意思？</div>
+        `;
+        setTimeout(() => speakArabic(currentQuizTts), 250);
+
+        optsContainer.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3';
+        choices.forEach(opt => {
+          const btn = document.createElement('button');
+          btn.className = 'py-3.5 px-4 rounded-2xl bg-papyrus hover-sand border-2 border-sand text-nile-900 font-black text-base shadow-sm transition active:scale-95';
+          btn.textContent = opt.zh;
+          btn.onclick = () => checkQuizAnswer(opt.id, btn);
+          optsContainer.appendChild(btn);
+        });
+        return;
+      }
+
+      optsContainer.className = 'grid grid-cols-2 sm:grid-cols-4 gap-3';
+      const scenario = QUIZ_SCENARIOS[Math.floor(Math.random() * QUIZ_SCENARIOS.length)];
+      document.getElementById('quizScenarioTag').textContent =
+        quizMode === 'listen' ? '👂 聽力實戰：老闆剛剛開價多少埃鎊？' : scenario.tag;
+
+      const commonPrices = [
+        5, 6, 7, 8, 15, 20, 25, 30, 35, 40, 45, 50, 60, 65, 70, 75, 80, 90,
+        100, 120, 150, 175, 200, 250, 300, 350, 400, 450, 500, 600, 750, 800, 1000
+      ];
+
+      let target;
+      if (quizMode === 'read' && scenario.range === 'plate') {
+        target = Math.floor(Math.random() * 900) + 100;
+      } else {
+        target = commonPrices[Math.floor(Math.random() * commonPrices.length)];
+      }
+
+      currentQuizAnswer = target;
+      currentQuizPhrase = null;
+      const info = numberToArabicInfo(target);
+      currentQuizTts = info.arText;
+
+      if (quizMode === 'read') {
+        promptArea.innerHTML = `
+          <div class="arabic-num text-6xl sm:text-7xl font-extrabold text-white tracking-widest drop-shadow">
+            ${toEasternArabic(target)}
+          </div>
+          <div class="text-xs text-slate-300 mt-2">請問這個數字是多少？</div>
+        `;
+      } else {
+        promptArea.innerHTML = `
+          <button onclick="playQuizAudio()" class="w-24 h-24 rounded-full bg-gold-500 hover-gold-400 text-nile-900 text-4xl shadow-lg active:scale-95 transition mx-auto flex items-center justify-center">
+            🔊
+          </button>
+          <div class="text-xs text-slate-300 mt-3">點擊上方喇叭聽老闆念出價錢，再選出正確數字！</div>
+        `;
+        setTimeout(() => speakArabic(currentQuizTts), 250);
+      }
+
+      const options = new Set([target]);
+      let guard = 0;
+      while (options.size < 4 && guard < 40) {
+        guard++;
+        let fake;
+        if (target >= 100) {
+          const delta = (Math.floor(Math.random() * 5) - 2) * 50 || 100;
+          fake = Math.max(10, target + delta);
+        } else {
+          fake = commonPrices[Math.floor(Math.random() * 18)];
+        }
+        if (fake !== target) options.add(fake);
+      }
+
+      const shuffledOpts = Array.from(options).sort(() => Math.random() - 0.5);
+      shuffledOpts.forEach(opt => {
+        const btn = document.createElement('button');
+        btn.className = 'py-4 px-3 rounded-2xl bg-papyrus hover-sand border-2 border-sand text-nile-900 font-black text-xl sm:text-2xl shadow-sm transition active:scale-95';
+        btn.textContent = `${opt}${quizMode === 'listen' ? ' EGP' : scenario.unit}`;
+        btn.onclick = () => checkQuizAnswer(opt, btn);
+        optsContainer.appendChild(btn);
+      });
+    }
+
+    function playQuizAudio() {
+      if (currentQuizTts) speakArabic(currentQuizTts);
+    }
+
+    function checkQuizAnswer(selected, btnEl) {
+      if (quizLocked) return;
+      quizLocked = true;
+
+      const feedback = document.getElementById('quizFeedback');
+      feedback.classList.remove('hidden', 'bg-emerald-100', 'text-emerald-900', 'bg-red-100', 'text-red-900');
+      speakArabic(currentQuizTts);
+
+      if (quizMode === 'phrase' && currentQuizPhrase) {
+        const p = currentQuizPhrase;
+        if (selected === currentQuizAnswer) {
+          playSfx('match');
+          quizStreak++;
+          btnEl.classList.add('bg-emerald-500', 'text-white', 'border-emerald-600');
+          feedback.classList.add('bg-emerald-100', 'text-emerald-900');
+          feedback.innerHTML = `✅ 答對了！「<strong>${p.zh}</strong>」念作：${p.roman}（${p.zhSound}）`;
+        } else {
+          playSfx('wrong');
+          quizStreak = 0;
+          btnEl.classList.add('bg-red-500', 'text-white', 'border-red-600', 'animate-shake');
+          feedback.classList.add('bg-red-100', 'text-red-900');
+          feedback.innerHTML = `❌ 正確答案是「<strong>${p.zh}</strong>」— ${p.roman}（${p.zhSound}）`;
+        }
+        document.getElementById('quizStreak').textContent = String(quizStreak);
+        setTimeout(nextQuizQuestion, 2300);
+        return;
+      }
+
+      const info = numberToArabicInfo(currentQuizAnswer);
+      if (selected === currentQuizAnswer) {
+        playSfx('match');
+        quizStreak++;
+        btnEl.classList.add('bg-emerald-500', 'text-white', 'border-emerald-600');
+        feedback.classList.add('bg-emerald-100', 'text-emerald-900');
+        feedback.innerHTML = `✅ 答對了！<strong>${currentQuizAnswer}</strong>（<span class="arabic-num">${toEasternArabic(currentQuizAnswer)}</span>）念作：${info.egText}`;
+      } else {
+        playSfx('wrong');
+        quizStreak = 0;
+        btnEl.classList.add('bg-red-500', 'text-white', 'border-red-600', 'animate-shake');
+        feedback.classList.add('bg-red-100', 'text-red-900');
+        feedback.innerHTML = `❌ 正確答案是 <strong>${currentQuizAnswer}</strong>（<span class="arabic-num">${toEasternArabic(currentQuizAnswer)}</span>），埃及口語：${info.egText}`;
+      }
+
+      document.getElementById('quizStreak').textContent = String(quizStreak);
+      setTimeout(nextQuizQuestion, 2100);
+    }
+
+    function renderTravelQuickPhrases() {
+      const container = document.getElementById('travelPhrasesGrid');
+      const quickIds = ['g03', 'g11', 's01', 's02', 's03', 's07'];
+      const quickList = quickIds.map(id => PHRASE_DATA.find(p => p.id === id)).filter(Boolean);
+      container.innerHTML = '';
+
+      quickList.forEach(p => {
+        const card = document.createElement('div');
+        card.className = 'p-3.5 rounded-xl bg-papyrus border border-sand flex items-center justify-between gap-3 hover-border-gold transition cursor-pointer';
+        card.onclick = () => speakArabic(p.tts);
+        card.innerHTML = `
+          <div class="space-y-0.5 min-w-0">
+            <div class="text-sm font-black text-nile-900">${p.zh}</div>
+            <div class="arabic-text text-lg font-bold text-terracotta">${p.ar}</div>
+            <div class="text-xs text-slate-600 truncate">${p.roman.split('（')[0]} ・ <strong>${p.zhSound}</strong></div>
+          </div>
+          <button type="button" class="w-10 h-10 flex-shrink-0 rounded-full bg-gold-500 hover-gold-400 text-white flex items-center justify-center shadow active:scale-90 transition">
+            🔊
+          </button>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    /* =========================================================================
+       10. 頁面載入初始化
+    ========================================================================= */
+    window.addEventListener('DOMContentLoaded', () => {
+      loadFavorites();
+      selectCategory('basic');
+      selectPhraseCategory('greetings');
+      updateBargainBuilder();
+      updateConverter();
+      renderTravelQuickPhrases();
+    });
+  </script>
+</body>
+</html>
